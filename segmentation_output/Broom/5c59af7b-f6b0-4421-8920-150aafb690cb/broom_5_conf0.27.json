@@ -1,0 +1,48 @@
+{
+  "version": "6.3.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "broom",
+      "points": [
+        [
+          615.0,
+          1232.0
+        ],
+        [
+          615.0,
+          1242.0
+        ],
+        [
+          639.0,
+          1242.0
+        ],
+        [
+          639.0,
+          1227.0
+        ],
+        [
+          620.0,
+          1227.0
+        ],
+        [
+          620.0,
+          1231.0
+        ],
+        [
+          619.0,
+          1232.0
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "polygon",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "broom_5_conf0.27.png",
+  "imageData": null,
+  "imageHeight": 1963,
+  "imageWidth": 640
+}

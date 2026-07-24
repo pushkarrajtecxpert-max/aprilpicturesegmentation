@@ -1,0 +1,14 @@
+artifact_uri: file:D:/aprilpicturesegmentation/runs/mlflow/270234467972548828/33e71aabd66c46baacf5fa2b756173a7/artifacts
+end_time: 1784610420308
+entry_point_name: ''
+experiment_id: '270234467972548828'
+lifecycle_stage: active
+run_id: 33e71aabd66c46baacf5fa2b756173a7
+run_name: Wall (Tile Cleaning)
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1784547533242
+status: 3
+tags: []
+user_id: DELL

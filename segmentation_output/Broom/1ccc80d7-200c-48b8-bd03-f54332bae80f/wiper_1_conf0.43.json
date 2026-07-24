@@ -1,0 +1,36 @@
+{
+  "version": "6.3.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "wiper",
+      "points": [
+        [
+          580.0,
+          1416.0
+        ],
+        [
+          580.0,
+          1431.0
+        ],
+        [
+          615.0,
+          1431.0
+        ],
+        [
+          615.0,
+          1416.0
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "polygon",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "wiper_1_conf0.43.png",
+  "imageData": null,
+  "imageHeight": 1432,
+  "imageWidth": 616
+}

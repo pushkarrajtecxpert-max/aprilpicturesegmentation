@@ -1,0 +1,283 @@
+Image,Predicted_Parameter,Parameter_Confidence,Predicted_Rating,Rating_Confidence,Ranking_Score,Error,Agent_Action,Priority
+0b01bfcc-59d1-4f66-a1f7-dbcda7e6b650.jpg,Door (Cleaning),0.852531314,Dirty,0.999930143,0.999930143,,Auto-Dispatch Work Order,High
+0b16d70e-8cf5-4203-b6a0-59de0f98d477.jpg,Wall (Tile Cleaning),0.778167307,Dirty,0.999518037,0.999518037,,Auto-Dispatch Work Order,High
+0c3d8cb2-889b-454e-8fc5-e7f14ecb41c7.jpg,Door (Cleaning),0.692824423,Dirty,0.997434437,0.997434437,,Auto-Dispatch Work Order,High
+00a7625a-3558-455f-ab69-95d1ba0b16ef.jpg,Bin,0.616352022,Missing,0.99741298,0.99741298,,Auto-Dispatch Work Order,High
+43646d37-768a-4777-a6b8-f738661f61ab.jpg,WC Cleanliness,0.310832918,Dirty,0.994898736,0.994898736,,Auto-Dispatch Work Order,High
+0ba7828a-c517-4556-8cc5-992caaf579d2.jpg,Door (Cleaning),0.854074836,Dirty,0.990884364,0.990884364,,Auto-Dispatch Work Order,High
+ede80106-7a16-46a9-bf0f-a22bef0c434e.jpg,WC Cleanliness,0.369844079,Stained,0.988056302,0.988056302,,Auto-Dispatch Work Order,High
+0b033d22-d38d-4b0e-a2f3-6382282d3bb2.jpg,Bin,0.407282323,Missing,0.987450838,0.987450838,,Auto-Dispatch Work Order,High
+0a630eb0-b91e-4751-855d-a39b139df012.jpg,Door (Cleaning),0.333374619,Unclean,0.987263024,0.987263024,,Auto-Dispatch Work Order,High
+9e01c7ec-f591-4782-afdd-4fd45345577a.jpg,WC Cleanliness,0.747535169,Dirty,0.98622036,0.98622036,,Auto-Dispatch Work Order,High
+72a71d7c-18bb-4dd6-b403-c71d0fc1e89b.jpg,WC Cleanliness,0.843868494,Dirty,0.984633625,0.984633625,,Auto-Dispatch Work Order,High
+0b1a71af-44f2-4b3e-820b-a580ee0a5a12.jpg,Mirror,0.480239302,Missing,0.981553078,0.981553078,,Auto-Dispatch Work Order,High
+0a66707f-4028-442a-acb0-2d792b0876a5.jpg,Door (Cleaning),0.8349756,Dirty,0.974069893,0.974069893,,Auto-Dispatch Work Order,High
+0b9629ab-99b3-4d9b-8330-7e103b431534.jpg,Drainage (Pipe),0.360570997,Missing,0.970612645,0.970612645,,Auto-Dispatch Work Order,High
+e1657e6f-6c90-4ac3-8e05-561b9c3cb627.jpg,WC Cleanliness,0.868409276,Dirty,0.970611632,0.970611632,,Auto-Dispatch Work Order,High
+f9f755b2-2b89-421d-a9e9-213d3ab73148.jpg,WC Cleanliness,0.783366799,Dirty,0.970358312,0.970358312,,Auto-Dispatch Work Order,High
+e295d87b-3da6-4edd-867d-b928d40064b4.jpg,Door (Cleaning),0.390924275,Dirty,0.969779611,0.969779611,,Auto-Dispatch Work Order,High
+0a9cff5f-2906-4289-b019-33dbb6ce3f46.jpg,Drainage (Pipe),0.709500611,Missing,0.968550265,0.968550265,,Auto-Dispatch Work Order,High
+c70d511d-68cd-432f-8b5c-79eb3147ab2a.jpg,WC Cleanliness,0.854557574,Dirty,0.966158152,0.966158152,,Auto-Dispatch Work Order,High
+0eb424b6-9fa3-4a56-9f5b-5132f5b6a53b.jpg,WC Cleanliness,0.78037411,Dirty,0.964876115,0.964876115,,Auto-Dispatch Work Order,High
+0af6c174-e3a9-417e-beef-5953e6118f3b.jpg,WC Cleanliness,0.875257969,Dirty,0.963547051,0.963547051,,Auto-Dispatch Work Order,High
+0c54da71-edca-4026-bf64-68f760d050a0.jpg,Door (Cleaning),0.78702879,Dirty,0.962380946,0.962380946,,Auto-Dispatch Work Order,High
+d73786d9-4f03-4958-8e34-f120c8e4c91f.jpg,WC Cleanliness,0.880334496,Unclean,0.955904722,0.955904722,,Auto-Dispatch Work Order,High
+14324b9f-5509-4fe6-a5d2-39fb1fb4d320.jpg,Drainage (Pipe),0.272927105,Missing,0.9545452,0.9545452,,Auto-Dispatch Work Order,High
+b9d11f46-edd0-42a0-97a5-76914f904a6c.jpg,Mirror,0.267330408,Missing,0.950551867,0.950551867,,Auto-Dispatch Work Order,High
+0ab543c5-f9b0-48d2-8dda-4527709891b2.jpg,Drainage (Pipe),0.61730206,Missing,0.950052023,0.950052023,,Auto-Dispatch Work Order,High
+0b7ef64b-dd68-413b-815e-44718af5ee92.jpg,WC Cleanliness,0.795185685,Dirty,0.94934833,0.94934833,,Auto-Dispatch Work Order,High
+014f1d96-4edf-440f-9ab0-4bb4129ad8c2.jpg,WC Cleanliness,0.254232824,Stained,0.946791112,0.946791112,,Auto-Dispatch Work Order,High
+0c7acc10-6992-479c-8d7b-c8086cb54df1.jpg,Drainage (Pipe),0.337896615,Missing,0.943687081,0.943687081,,Auto-Dispatch Work Order,High
+be616da5-172d-4906-9764-f3c982b9d0d2.jpg,WC Cleanliness,0.803065121,Unclean,0.934432268,0.934432268,,Auto-Dispatch Work Order,High
+0b9f125f-a554-4525-b66a-81365f159730.jpg,Wall (Tile Cleaning),0.575546324,Dirty,0.931995153,0.931995153,,Auto-Dispatch Work Order,High
+9407b5d8-0bae-4a1e-8be5-b333a6b61101.jpg,WC Cleanliness,0.707116902,Dirty,0.91579628,0.91579628,,Auto-Dispatch Work Order,High
+7ada1915-c911-41ed-953a-386e8b0e1b6c.jpg,WC Cleanliness,0.82603848,Dirty,0.915327728,0.915327728,,Auto-Dispatch Work Order,High
+d3cf30d8-d9b9-411b-9a1c-42286f7f9200.jpg,WC Cleanliness,0.869626343,Dirty,0.91474396,0.91474396,,Auto-Dispatch Work Order,High
+0ab0387f-c822-4702-a725-9acf5be30c6f.jpg,WC Cleanliness,0.90361172,Unclean,0.8960042,0.8960042,,Auto-Dispatch Work Order,High
+ffcbebcd-125f-41d0-93ff-d617e61d531e.jpg,Door (Cleaning),0.548498452,Unclean,0.885035276,0.885035276,,Auto-Dispatch Work Order,High
+0b4e80ed-c95a-4da6-ab4c-9c70ceaad476.jpg,Wall (Tile Cleaning),0.860366762,Dirty,0.883822978,0.883822978,,Auto-Dispatch Work Order,High
+e59800ca-e994-4964-a8b9-7bcd389ef50c.jpg,Mirror,0.404155105,Missing,0.883313,0.883313,,Auto-Dispatch Work Order,High
+a5d5e577-91f9-4cb3-8075-b9568866bdbc.jpg,WC Cleanliness,0.8600173,Dirty,0.880956769,0.880956769,,Auto-Dispatch Work Order,High
+26e6508e-5390-45e1-b8f6-bdd0ee6deb8e.jpg,WC Cleanliness,0.861865699,Dirty,0.876146376,0.876146376,,Auto-Dispatch Work Order,High
+a64bf6ff-67b1-4ce8-9c15-04ba9fea5c16.jpg,WC Cleanliness,0.307134151,Unclean,0.869270325,0.869270325,,Auto-Dispatch Work Order,High
+5b757831-d9e1-4e2f-84da-7f4d248bbd35.jpg,WC Cleanliness,0.635794878,Unclean,0.852760732,0.852760732,,Auto-Dispatch Work Order,High
+8406582d-5d77-4039-93e2-c4cdba6fe275.jpg,WC Cleanliness,0.343569219,Stained,0.846796393,0.846796393,,Auto-Dispatch Work Order,High
+311d4b2f-317e-42f8-9ac4-ea6e132ea796.jpg,WC Cleanliness,0.843584001,Unclean,0.84357518,0.84357518,,Auto-Dispatch Work Order,High
+0a3d43d0-aad3-4692-942b-4e4dc32f8422.jpg,Light Fixture,0.280117601,Missing,0.841217816,0.841217816,,Auto-Dispatch Work Order,High
+c269ef9c-16ae-49df-a184-430e2a55fe02.jpg,WC Cleanliness,0.647054374,Dirty,0.837815821,0.837815821,,Auto-Dispatch Work Order,High
+6ff8710a-824e-40f5-98fc-0c08e883d7aa.jpg,WC Cleanliness,0.466463238,Dirty,0.831063747,0.831063747,,Auto-Dispatch Work Order,High
+ed1bc4ad-aced-414d-a5d1-362ff22129d7.jpg,WC Cleanliness,0.887032151,Dirty,0.828420818,0.828420818,,Auto-Dispatch Work Order,High
+d2d746e8-f4f4-4dce-9686-65710cadbb8c.jpg,WC Cleanliness,0.583831906,Unclean,0.82626462,0.82626462,,Auto-Dispatch Work Order,High
+895ed7c2-384b-4e5e-8c90-37299b67aea7.jpg,WC Cleanliness,0.909608126,Unclean,0.823643565,0.823643565,,Auto-Dispatch Work Order,High
+0b3a0c1f-d4ce-4246-a2c7-db492cb60776.jpg,WC Cleanliness,0.853063464,Unclean,0.823135853,0.823135853,,Auto-Dispatch Work Order,High
+04b0b510-3ac8-4a25-9878-7258635d5127.jpg,WC Cleanliness,0.828049541,Dirty,0.820441425,0.820441425,,Auto-Dispatch Work Order,High
+0a423e2f-f8e0-4ca8-acc7-28ed9a3ce1b6.jpg,Drainage (Pipe),0.508304,Missing,0.813346505,0.813346505,,Auto-Dispatch Work Order,High
+2e5cdf27-51fd-45ea-93f0-d8dcb015abc3.jpg,WC Cleanliness,0.749784887,Dirty,0.810233831,0.810233831,,Auto-Dispatch Work Order,High
+6459efdc-d419-4dec-912e-08321161c38d.jpg,WC Cleanliness,0.75796479,Stained,0.79835391,0.79835391,,Auto-Dispatch Work Order,High
+3ad36a8e-3121-45d5-896b-e9e4edc8c678.jpg,WC Cleanliness,0.703945041,Stained,0.796679556,0.796679556,,Auto-Dispatch Work Order,High
+de3692b1-022d-46ec-9b00-33e9db05fce7.jpg,WC Cleanliness,0.886522532,Dirty,0.794640839,0.794640839,,Auto-Dispatch Work Order,High
+29b1b386-eb18-4116-888b-0af259b5b1e9.jpg,WC Cleanliness,0.378314763,Unclean,0.780984402,0.780984402,,Auto-Dispatch Work Order,High
+0a9103eb-593a-4bf9-bb17-a7295186ad1a.jpg,Door (Cleaning),0.791117132,Dirty,0.774350822,0.774350822,,Auto-Dispatch Work Order,High
+f6246b46-40b4-45bf-9975-fb442c50f7c9.jpg,WC Cleanliness,0.865007222,Unclean,0.770114541,0.770114541,,Auto-Dispatch Work Order,High
+0a815290-7fb5-4fd4-b87a-07999ed56fad.jpg,Floor (Cleaning),0.741114795,Dirty,0.768907487,0.768907487,,Auto-Dispatch Work Order,High
+c4646113-f9d9-427a-8ddc-2aece0c30cf9.jpg,WC Cleanliness,0.505929589,Unclean,0.763375223,0.763375223,,Auto-Dispatch Work Order,High
+8932fef9-e218-4776-90de-7fe4b83369fe.jpg,WC Cleanliness,0.856834292,Dirty,0.757484198,0.757484198,,Auto-Dispatch Work Order,High
+51a2313b-7f30-4322-ac53-6ce4936396d5.jpg,WC Cleanliness,0.847048521,Unclean,0.74645251,0.74645251,,Auto-Dispatch Work Order,High
+fb93c59c-3a32-49ab-95b5-02a51814d1b8.jpg,WC Cleanliness,0.812688947,Stained,0.745788932,0.745788932,,Auto-Dispatch Work Order,High
+0a7c9c7b-8d43-458e-8a80-1ec756d92db5.jpg,Door (Cleaning),0.74816823,Dirty,0.744546235,0.744546235,,Auto-Dispatch Work Order,High
+0b06eab6-8d9d-4164-9a61-e4070b2986b9.jpg,Floor (Cleaning),0.847714305,Dirty,0.73794359,0.73794359,,Auto-Dispatch Work Order,High
+ba879ac2-c40d-4aed-af7d-00b3e0fff507.jpg,WC Cleanliness,0.766309857,Unclean,0.735551834,0.735551834,,Auto-Dispatch Work Order,High
+eb938f3a-060b-495f-b2e9-f7eee31e7fca.jpg,WC Cleanliness,0.847723842,Stained,0.731417,0.731417,,Auto-Dispatch Work Order,High
+42385cb4-8b62-4854-a17a-ea966eafdd61.jpg,WC Cleanliness,0.272415966,Unclean,0.72967881,0.72967881,,Auto-Dispatch Work Order,High
+2b47e581-cd5b-4b10-9d9b-bc3e396fae34.jpg,WC Cleanliness,0.818499148,Stained,0.727909505,0.727909505,,Auto-Dispatch Work Order,High
+f83a633d-cf36-47b4-b243-f295855a0bfe.jpg,WC Cleanliness,0.61985755,Dirty,0.705440283,0.705440283,,Auto-Dispatch Work Order,High
+465973e4-2e11-4ad1-bc95-4c70b1c82702.jpg,WC Cleanliness,0.870230496,Stained,0.700861633,0.700861633,,Auto-Dispatch Work Order,High
+0bc3562d-57b8-4fa8-aca1-2ae7930174c6.jpg,WC Cleanliness,0.463568509,Stained,0.690381527,0.690381527,,Auto-Dispatch Work Order,High
+1d100cc0-381f-4bc0-8258-08be600d781c.jpg,WC Cleanliness,0.894948363,Dirty,0.674328446,0.674328446,,Auto-Dispatch Work Order,High
+437dbf4e-f00b-4546-9a57-1d6c8bed68b2.jpg,WC Cleanliness,0.871531129,Stained,0.674176514,0.674176514,,Auto-Dispatch Work Order,High
+cc472834-583a-451b-a3e1-7a3e1fbd72fb.jpg,WC Cleanliness,0.84046036,Stained,0.672530174,0.672530174,,Auto-Dispatch Work Order,High
+48e33113-5f52-484d-9719-4012c1545929.jpg,WC Cleanliness,0.833047211,Dirty,0.667092323,0.667092323,,Auto-Dispatch Work Order,High
+2ea31dd5-73fc-4002-b6a2-9473ade2f441.jpg,WC Cleanliness,0.783331156,Dirty,0.666956723,0.666956723,,Auto-Dispatch Work Order,High
+212127a0-1d09-4c56-a648-f43795d9f8f4.jpg,WC Cleanliness,0.857684195,Unclean,0.664202392,0.664202392,,Auto-Dispatch Work Order,High
+b3081323-4f5e-4e0d-a65f-9cf89af49253.jpg,WC Cleanliness,0.788042545,Dirty,0.663151503,0.663151503,,Auto-Dispatch Work Order,High
+f1dd8c2c-fa3b-48e9-b9b3-0eaada00b8eb.jpg,WC Cleanliness,0.839991033,Dirty,0.661494493,0.661494493,,Auto-Dispatch Work Order,High
+cd4e17ef-8cb9-44f9-9f0b-8e55ebacdd8f.jpg,WC Cleanliness,0.894740582,Stained,0.65518564,0.65518564,,Auto-Dispatch Work Order,High
+0c10a7ec-9159-4a89-99f2-23032d65694b.jpg,Door (Cleaning),0.741724014,Unclean,0.654280663,0.654280663,,Auto-Dispatch Work Order,High
+d0ea2039-7d5a-4f4c-8fd0-67eade79d55d.jpg,WC Cleanliness,0.81682688,Dirty,0.647467732,0.647467732,,Auto-Dispatch Work Order,High
+fcbddf68-863d-4b1d-ac09-9034fc95b0a4.jpg,Mirror,0.58778137,Missing,0.647361457,0.647361457,,Auto-Dispatch Work Order,High
+f6f98212-069f-4023-a31f-07e135c5af16.jpg,WC Cleanliness,0.833611727,Dirty,0.640987217,0.640987217,,Auto-Dispatch Work Order,High
+8c481cf9-ea49-4234-8038-bd924d562a8c.jpg,WC Cleanliness,0.485328883,Unclean,0.640496373,0.640496373,,Auto-Dispatch Work Order,High
+40832f41-0c73-4d6c-9c07-4341ec0ce98c.jpg,WC Cleanliness,0.850455761,Unclean,0.636446953,0.636446953,,Auto-Dispatch Work Order,High
+00d43207-8aac-4e0d-982d-6fed5e9fbf72.jpg,Door (Cleaning),0.820613801,Unclean,0.63191098,0.63191098,,Auto-Dispatch Work Order,High
+4f75ba68-584c-4c10-a0b9-5f055d101367.jpg,WC Cleanliness,0.82855922,Stained,0.620856225,0.620856225,,Auto-Dispatch Work Order,High
+bdae5874-1b4e-412d-8251-39fb7492e13f.jpg,WC Cleanliness,0.5924564,Stained,0.612940013,0.612940013,,Auto-Dispatch Work Order,High
+fd6c5575-6ffd-47c3-ba8a-8febb25d757f.jpg,WC Cleanliness,0.898018479,Unclean,0.612722933,0.612722933,,Auto-Dispatch Work Order,High
+d5abf173-0490-4071-bc43-026c0fb603f5.jpg,WC Cleanliness,0.896632612,Unclean,0.611974478,0.611974478,,Auto-Dispatch Work Order,High
+8933f6fe-275d-4cce-901d-230ccb1d0768.jpg,Mirror,0.870014906,Missing,0.611702681,0.611702681,,Auto-Dispatch Work Order,High
+7894833f-d132-46ec-a5ad-dfe3f1f0f622.jpg,WC Cleanliness,0.897875369,Unclean,0.606367946,0.606367946,,Auto-Dispatch Work Order,High
+0b2817ba-9a38-4d3b-95ae-b91921f17ff0.jpg,Door (Cleaning),0.793006003,Unclean,0.600859225,0.600859225,,Auto-Dispatch Work Order,High
+c34c5909-eafa-45ee-a60b-4553e4846048.jpg,WC Cleanliness,0.856483281,Unclean,0.598807693,0.598807693,,Flag for Manual Review (Low Confidence),Medium
+4db4b53a-59e1-4673-81b3-49b5392e4fe9.jpg,WC Cleanliness,0.895922363,Functional,0.597360492,0.597360492,,Flag for Manual Review (Low Confidence),Medium
+00b82dda-a0f6-4bad-ad1b-b33c7d9204fd.jpg,Entrance Gate,0.701962531,Damages,0.59395051,0.59395051,,Flag for Manual Review (Low Confidence),Medium
+0affd476-1516-462e-9a9d-11aa34519ea8.jpg,Wall (Tile Cleaning),0.739778399,Stable,0.591514945,0.591514945,,Flag for Manual Review (Low Confidence),Medium
+0bb937bd-2d7c-493d-ab86-e14c14718933.jpg,Electric Panel,0.288146615,Stable,0.589215517,0.589215517,,Flag for Manual Review (Low Confidence),Medium
+4305aed4-ddc5-483d-a57c-dee8a18d8fde.jpg,WC Cleanliness,0.923861504,Maintained,0.589158654,0.589158654,,Flag for Manual Review (Low Confidence),Medium
+4c308a61-dbdd-44bf-9ad7-30f49c507027.jpg,WC Cleanliness,0.864249229,Clean,0.588684678,0.588684678,,Flag for Manual Review (Low Confidence),Medium
+4c3c9117-a887-4ec4-a244-6160a66c541c.jpg,WC Cleanliness,0.845540285,Maintained,0.587579548,0.587579548,,Flag for Manual Review (Low Confidence),Medium
+d6c05327-bc7c-4ca1-bd4f-5df3f204141d.jpg,Door (Cleaning),0.35947445,Clean,0.584376812,0.584376812,,Flag for Manual Review (Low Confidence),Medium
+29defb8e-cc2b-4d81-9822-594f0dd8e497.jpg,WC Cleanliness,0.896738827,Functional,0.584152341,0.584152341,,Flag for Manual Review (Low Confidence),Medium
+94abb5b9-f0f4-4ac2-a67c-de36fa8724dc.jpg,WC Cleanliness,0.637571573,Clean,0.584050477,0.584050477,,Flag for Manual Review (Low Confidence),Medium
+b5bdfcc4-5dd5-4290-b36b-508413ca0ffb.jpg,Electric Panel,0.29739359,Stable,0.582071722,0.582071722,,Flag for Manual Review (Low Confidence),Medium
+1bac97ea-c8fe-4264-b961-e3e0d9f4ab2c.jpg,WC Cleanliness,0.904708266,Functional,0.580207109,0.580207109,,Flag for Manual Review (Low Confidence),Medium
+389a1f2e-1abe-4ab6-a4ae-3d9afdf5e074.jpg,WC Cleanliness,0.876517415,Unclean,0.5799734,0.5799734,,Flag for Manual Review (Low Confidence),Medium
+0bc22b77-eedd-4631-b2fd-4fa982fd2e9d.jpg,WC Cleanliness,0.871080518,Unclean,0.574812591,0.574812591,,Flag for Manual Review (Low Confidence),Medium
+1b5a44d5-b156-44ba-b3e1-4df6b008b205.jpg,WC Cleanliness,0.881030619,Dirty,0.573473573,0.573473573,,Flag for Manual Review (Low Confidence),Medium
+5bbf3ef9-befb-4c1f-8477-7bdfcad590e8.jpg,WC Cleanliness,0.907435715,Unclean,0.573336899,0.573336899,,Flag for Manual Review (Low Confidence),Medium
+88c28399-ab85-4d11-b372-9643dab43385.jpg,WC Cleanliness,0.764829516,Maintained,0.571162105,0.571162105,,Flag for Manual Review (Low Confidence),Medium
+84312bf5-cebb-495b-a474-c010ceb952f5.jpg,WC Cleanliness,0.826904833,Unclean,0.56823194,0.56823194,,Flag for Manual Review (Low Confidence),Medium
+e5588d10-c4d9-4936-9f15-3cfe2221f892.jpg,WC Cleanliness,0.375632137,Clean,0.567641973,0.567641973,,Flag for Manual Review (Low Confidence),Medium
+c627cfb4-62d3-4bc1-a815-1d8e27763896.jpg,Fan,0.511603832,,0.567440927,0.567440927,,Flag for Manual Review (Low Confidence),Medium
+618edd97-ca9d-4f29-ab04-daa590ee6698.jpg,WC Cleanliness,0.886080444,Clean,0.566583931,0.566583931,,Flag for Manual Review (Low Confidence),Medium
+2ece8bdf-9885-47c8-bd1f-029a25313f04.jpg,Door (Cleaning),0.342494726,Dirty,0.565109849,0.565109849,,Flag for Manual Review (Low Confidence),Medium
+bcbd53e3-ea0b-4f13-b030-0b9d52bd2723.jpg,WC Cleanliness,0.803732157,Unclean,0.565012872,0.565012872,,Flag for Manual Review (Low Confidence),Medium
+94f23d28-bf96-4b00-bd8d-3945b0876a10.jpg,WC Cleanliness,0.836617053,Maintained,0.564746141,0.564746141,,Flag for Manual Review (Low Confidence),Medium
+2368f40b-6938-4865-8b64-aadf1593acf5.jpg,WC Cleanliness,0.825619698,Clean,0.564646304,0.564646304,,Flag for Manual Review (Low Confidence),Medium
+4ad15f3c-d60b-4b1a-b403-457811fc9589.jpg,WC Cleanliness,0.837530911,Clean,0.560138166,0.560138166,,Flag for Manual Review (Low Confidence),Medium
+8ad0762c-3b1a-40f0-84c2-b97621918310.jpg,WC Cleanliness,0.430360138,Functional,0.559396446,0.559396446,,Flag for Manual Review (Low Confidence),Medium
+125d28c0-9986-4126-85bc-2ef7668546f3.jpg,WC Cleanliness,0.621744812,Maintained,0.555323362,0.555323362,,Flag for Manual Review (Low Confidence),Medium
+0d0eb1ce-37af-4c87-9b85-e0370029ca91.jpg,WC Cleanliness,0.89173311,Functional,0.554405808,0.554405808,,Flag for Manual Review (Low Confidence),Medium
+f9f95244-0b0d-478c-8961-4c6bad879893.jpg,WC Cleanliness,0.483950436,Unclean,0.55339241,0.55339241,,Flag for Manual Review (Low Confidence),Medium
+0ade4161-0cdb-4955-86fa-aa7809433595.jpg,Floor (Cleaning),0.2773965,Functional,0.553191781,0.553191781,,Flag for Manual Review (Low Confidence),Medium
+829696b0-be88-45fa-9d26-d8a275a3d460.jpg,WC Cleanliness,0.845023215,Clean,0.552597046,0.552597046,,Flag for Manual Review (Low Confidence),Medium
+0af7fa77-0130-426e-ac38-5ee156c361d0.jpg,Wall (Tile Cleaning),0.379862219,Stain,0.552327573,0.552327573,,Flag for Manual Review (Low Confidence),Medium
+da940e1b-5920-4801-baca-10d68ddb6fce.jpg,WC Cleanliness,0.888400674,Maintained,0.549861312,0.549861312,,Flag for Manual Review (Low Confidence),Medium
+8e098f5b-1498-4524-aa39-dd80f4f5dc03.jpg,WC Cleanliness,0.838605165,Functional,0.547704339,0.547704339,,Flag for Manual Review (Low Confidence),Medium
+1e492e8b-c7ec-4662-bf24-5fcd749a8585.jpg,WC Cleanliness,0.923804045,Functional,0.546800673,0.546800673,,Flag for Manual Review (Low Confidence),Medium
+158181c6-d5b5-47aa-a938-6d8d22245f0d.jpg,WC Cleanliness,0.852410972,Unclean,0.544983566,0.544983566,,Flag for Manual Review (Low Confidence),Medium
+04001e66-d083-433b-b314-ca43b572c101.jpg,WC Cleanliness,0.893684685,Maintained,0.544839203,0.544839203,,Flag for Manual Review (Low Confidence),Medium
+f801ad9f-acdd-4fe4-b5f6-fdafb3d51907.jpg,WC Cleanliness,0.758391738,Maintained,0.544304073,0.544304073,,Flag for Manual Review (Low Confidence),Medium
+38187ffc-b827-4cb2-baa1-92cd7f7e394a.jpg,WC Cleanliness,0.895059347,Stained,0.541723728,0.541723728,,Flag for Manual Review (Low Confidence),Medium
+9210c520-a904-480d-8a9b-7b0003c610c9.jpg,WC Cleanliness,0.821744144,Dirty,0.537717879,0.537717879,,Flag for Manual Review (Low Confidence),Medium
+cfae7e03-eb48-4920-bb9f-b96947f6d99f.jpg,WC Cleanliness,0.861670971,Dirty,0.536035776,0.536035776,,Flag for Manual Review (Low Confidence),Medium
+8c10418c-d01e-4899-b755-f146f17858fa.jpg,WC Cleanliness,0.830089927,Unclean,0.53590709,0.53590709,,Flag for Manual Review (Low Confidence),Medium
+dc24af61-4aff-4817-a1e9-58b1dec935ad.jpg,WC Cleanliness,0.863916814,Dirty,0.53259784,0.53259784,,Flag for Manual Review (Low Confidence),Medium
+0c443b48-f4f2-4eff-834a-f8a5c03bd202.jpg,Fan,0.380774617,Stable,0.531822145,0.531822145,,Flag for Manual Review (Low Confidence),Medium
+45321e4a-b55a-4b7f-b677-1837a417f88a.jpg,WC Cleanliness,0.877213836,Clean,0.530822277,0.530822277,,Flag for Manual Review (Low Confidence),Medium
+a07035c9-512f-4555-b25e-9f5aa94bf764.jpg,WC Cleanliness,0.880092859,Clean,0.53008765,0.53008765,,Flag for Manual Review (Low Confidence),Medium
+0b7e512d-9694-4bb9-998a-81c0ef92ede6.jpg,Drainage (Chamber),0.494829327,Damages,0.529301941,0.529301941,,Flag for Manual Review (Low Confidence),Medium
+12ce25c6-0572-42ea-b9ab-1d595831f426.jpg,WC Cleanliness,0.869008958,Maintained,0.528518736,0.528518736,,Flag for Manual Review (Low Confidence),Medium
+21fa5af0-a954-449a-93be-b6860b724a5f.jpg,WC Cleanliness,0.796279609,Maintained,0.528019428,0.528019428,,Flag for Manual Review (Low Confidence),Medium
+dcb71f69-763b-49c8-9ce4-65a75ad1cc44.jpg,Drainage (Chamber),0.443267465,Damages,0.527465343,0.527465343,,Flag for Manual Review (Low Confidence),Medium
+0a8c3eec-ce30-419a-8afe-2d79ede89563.jpg,WC Cleanliness,0.895309806,Maintained,0.526388347,0.526388347,,Flag for Manual Review (Low Confidence),Medium
+0bb5c3b6-d469-44f6-b47a-b117dbff7621.jpg,Entrance Gate,0.684066415,Missing,0.526272357,0.526272357,,Flag for Manual Review (Low Confidence),Medium
+5c3a44b7-cb01-47b4-97c6-53555d014793.jpg,WC Cleanliness,0.871884823,Functional,0.524012089,0.524012089,,Flag for Manual Review (Low Confidence),Medium
+79f3afa4-4696-40f7-bf2f-ff4c8c58da3f.jpg,WC Cleanliness,0.635606706,Maintained,0.522582948,0.522582948,,Flag for Manual Review (Low Confidence),Medium
+0adcbd85-c6bd-4260-8437-949985ef9b53.jpg,WC Cleanliness,0.404909074,Clean,0.521842301,0.521842301,,Flag for Manual Review (Low Confidence),Medium
+10341820-dc60-41b2-a244-ef2707312dc9.jpg,WC Cleanliness,0.884454727,Maintained,0.518491864,0.518491864,,Flag for Manual Review (Low Confidence),Medium
+b3c44297-338d-4519-ba56-e29569801090.jpg,WC Cleanliness,0.862873912,Clean,0.517404556,0.517404556,,Flag for Manual Review (Low Confidence),Medium
+0b0bac0c-3ff7-456e-ad71-0cd1ff41e0c8.jpg,Door (Cleaning),0.798031509,Dirty,0.517195821,0.517195821,,Flag for Manual Review (Low Confidence),Medium
+25cd7e48-62ad-4fb0-8b62-3491ede7bddb.jpg,WC Cleanliness,0.877004325,Maintained,0.515495837,0.515495837,,Flag for Manual Review (Low Confidence),Medium
+1193e944-ba9b-4d66-ac96-b2e88dcdbb34.jpg,WC Cleanliness,0.907354951,Clean,0.513398886,0.513398886,,Flag for Manual Review (Low Confidence),Medium
+0b207f1f-65f2-419f-ae9d-2543fd2ac0a4.jpg,WC Cleanliness,0.717104793,Unclean,0.512982368,0.512982368,,Flag for Manual Review (Low Confidence),Medium
+0a76b8ad-595a-4bc7-8609-36e132e353bc.jpg,Wall (Tile Cleaning),0.554647326,Dirty,0.512016654,0.512016654,,Flag for Manual Review (Low Confidence),Medium
+c265696c-1839-40f0-820e-14b772cb66fe.jpg,WC Cleanliness,0.841182053,Dirty,0.509799302,0.509799302,,Flag for Manual Review (Low Confidence),Medium
+7491f2e9-09c1-464b-84c1-49673390be5c.jpg,WC Cleanliness,0.911297977,Clean,0.50965178,0.50965178,,Flag for Manual Review (Low Confidence),Medium
+0bcb37d5-9446-4910-976d-403e5632daaa.jpg,WC Cleanliness,0.815247893,Maintained,0.509063005,0.509063005,,Flag for Manual Review (Low Confidence),Medium
+6f3e1165-d7ed-4c30-a673-3760746452b5.jpg,WC Cleanliness,0.916622281,Clean,0.507227004,0.507227004,,Flag for Manual Review (Low Confidence),Medium
+72990c38-5e7c-4749-b0c7-0db62778a7e5.jpg,WC Cleanliness,0.717168152,Maintained,0.506882608,0.506882608,,Flag for Manual Review (Low Confidence),Medium
+0b6a650d-8711-4192-8b1e-3ad23581d710.jpg,WC Cleanliness,0.872610152,Functional,0.506125629,0.506125629,,Flag for Manual Review (Low Confidence),Medium
+c32cde71-0b05-4374-b296-946db867a9cf.jpg,WC Cleanliness,0.7908144,Clean,0.506092191,0.506092191,,Flag for Manual Review (Low Confidence),Medium
+eda4e4c8-4ebc-412e-8d87-25ee429ca2ec.jpg,WC Cleanliness,0.881953657,Clean,0.504380941,0.504380941,,Flag for Manual Review (Low Confidence),Medium
+5741e4d8-2884-4a6d-b549-bb13f7871d65.jpg,WC Cleanliness,0.88711834,Clean,0.50335288,0.50335288,,Flag for Manual Review (Low Confidence),Medium
+737cb717-c0fc-4f11-8cd1-cd54e6e19292.jpg,WC Cleanliness,0.756678402,Unclean,0.503252327,0.503252327,,Flag for Manual Review (Low Confidence),Medium
+ece5e6c7-1946-467d-bdf9-d49034a5bf9e.jpg,WC Cleanliness,0.874106824,Dirty,0.502836645,0.502836645,,Flag for Manual Review (Low Confidence),Medium
+7dbe398a-03b8-4e9b-ab70-0e5a61e727ba.jpg,WC Cleanliness,0.874349415,Functional,0.50030756,0.50030756,,Flag for Manual Review (Low Confidence),Medium
+119e061d-1fa6-4d81-9070-72359138bf13.jpg,WC Cleanliness,0.875304163,Unclean,0.496820778,0.496820778,,Flag for Manual Review (Low Confidence),Medium
+cb0a5225-3139-403b-96d7-494681e54263.jpg,WC Cleanliness,0.823653936,Maintained,0.496680677,0.496680677,,Flag for Manual Review (Low Confidence),Medium
+0b23f454-1a15-4204-8a3a-22361db49fbf.jpg,Floor (Cleaning),0.901376486,Clean,0.496429861,0.496429861,,Flag for Manual Review (Low Confidence),Medium
+0c753bd9-6531-4bef-a6c9-9080fdba4788.jpg,Fan,0.300958514,Stable,0.496370554,0.496370554,,Flag for Manual Review (Low Confidence),Medium
+77f0208a-95c3-44b0-8ad1-f658986f6be6.jpg,Fan,0.638345659,,0.494988859,0.494988859,,Flag for Manual Review (Low Confidence),Medium
+62c36339-b9d0-49e7-b701-68932fc05306.jpg,WC Cleanliness,0.838310361,Unclean,0.493553221,0.493553221,,Flag for Manual Review (Low Confidence),Medium
+bbc95384-c567-4d47-a5ce-3da88a31d324.jpg,WC Cleanliness,0.897128403,Unclean,0.493027657,0.493027657,,Flag for Manual Review (Low Confidence),Medium
+97e88969-4c3e-4803-9342-70ba901971fe.jpg,WC Cleanliness,0.870107949,Maintained,0.492812276,0.492812276,,Flag for Manual Review (Low Confidence),Medium
+8d8f2c98-4872-4ab4-9aa2-8513a017884e.jpg,WC Cleanliness,0.860226929,Dirty,0.490957618,0.490957618,,Flag for Manual Review (Low Confidence),Medium
+0afc0051-34c0-4794-85cd-d7a8df87c114.jpg,Entrance Gate,0.949731946,Stable,0.490209609,0.490209609,,Flag for Manual Review (Low Confidence),Medium
+6b538a2c-196c-4456-aca4-363f351fa116.jpg,WC Cleanliness,0.797452986,Clean,0.487951815,0.487951815,,Flag for Manual Review (Low Confidence),Medium
+b1146ec6-f918-4db5-9957-f1a7b2e67c95.jpg,Bin,0.357455999,Missing,0.487322181,0.487322181,,Flag for Manual Review (Low Confidence),Medium
+34e2d654-f98f-4563-a53d-0a4f0dae1e57.jpg,WC Cleanliness,0.878283501,Functional,0.486956805,0.486956805,,Flag for Manual Review (Low Confidence),Medium
+0b5d419c-36a1-4751-b764-8d2acecf8199.jpg,WC Cleanliness,0.872287393,Clean,0.485759616,0.485759616,,Flag for Manual Review (Low Confidence),Medium
+e1f4cea7-1c13-4074-a9e4-7f9e66a4f00b.jpg,WC Cleanliness,0.776549578,Functional,0.484645009,0.484645009,,Flag for Manual Review (Low Confidence),Medium
+f9e286fb-49e5-4b46-81fc-1b4594e5214a.jpg,WC Cleanliness,0.882296085,Dirty,0.483902305,0.483902305,,Flag for Manual Review (Low Confidence),Medium
+0b3ec975-2487-4055-baa2-702bf7119971.jpg,WC Cleanliness,0.821405351,Clean,0.483239412,0.483239412,,Flag for Manual Review (Low Confidence),Medium
+fb1716f1-3a38-4fc1-b41c-4c38cbc10833.jpg,WC Cleanliness,0.805617392,Functional,0.482306629,0.482306629,,Flag for Manual Review (Low Confidence),Medium
+0b3c54d4-4a34-40a1-aead-3c99c5049237.jpg,Wall (Tile Cleaning),0.783830285,Unacceptable,0.481746763,0.481746763,,Flag for Manual Review (Low Confidence),Medium
+c820d890-59f0-4c27-9dc9-fa63a6f8cec9.jpg,WC Cleanliness,0.895454049,Clean,0.479510635,0.479510635,,Flag for Manual Review (Low Confidence),Medium
+8d187b3f-61f2-41f5-974b-2b52fe66b6d4.jpg,WC Cleanliness,0.862219989,Clean,0.478923023,0.478923023,,Flag for Manual Review (Low Confidence),Medium
+0b699012-0ae5-48f7-8fe3-37360a3dc007.jpg,Wall (Tile Cleaning),0.383552402,Stable,0.478280574,0.478280574,,Flag for Manual Review (Low Confidence),Medium
+8a29870a-939f-446e-8df7-7516ec01dee2.jpg,WC Cleanliness,0.913702548,Dirty,0.477894545,0.477894545,,Flag for Manual Review (Low Confidence),Medium
+0bdc543b-e2d6-49a5-9664-bdd5159e275d.jpg,Wall (Tile Cleaning),0.56653899,Dirty,0.477888703,0.477888703,,Flag for Manual Review (Low Confidence),Medium
+a1f42e52-da83-4b4b-ae1d-993c49be9090.jpg,WC Cleanliness,0.331552923,Stained,0.47648105,0.47648105,,Flag for Manual Review (Low Confidence),Medium
+6b7a7669-bae7-40d5-8ee2-aff16d3ecaf3.jpg,WC Cleanliness,0.730956197,Clean,0.472548813,0.472548813,,Flag for Manual Review (Low Confidence),Medium
+55e227b8-f453-4b60-813d-4684b7fb7b32.jpg,WC Cleanliness,0.852064133,Maintained,0.471646428,0.471646428,,Flag for Manual Review (Low Confidence),Medium
+9e1bcdd9-c285-4201-bda6-49bf22219ee2.jpg,WC Cleanliness,0.797572255,Functional,0.470745623,0.470745623,,Flag for Manual Review (Low Confidence),Medium
+0ae52c85-532f-4c7a-8f97-8d5bf2a9bbf3.jpg,Door (Cleaning),0.88704735,Dirty,0.469791681,0.469791681,,Flag for Manual Review (Low Confidence),Medium
+bd81df84-6354-4976-a92f-78e306323cfb.jpg,WC Cleanliness,0.841715574,Dirty,0.466792047,0.466792047,,Flag for Manual Review (Low Confidence),Medium
+0bcf82bf-69c5-4b7b-8e93-4621d2c1753a.jpg,Wall (Tile Cleaning),0.855113447,Unacceptable,0.465968013,0.465968013,,Flag for Manual Review (Low Confidence),Medium
+9ca67a80-285d-467e-8c17-c43215c2b7ac.jpg,WC Cleanliness,0.73734647,Clean,0.464126736,0.464126736,,Flag for Manual Review (Low Confidence),Medium
+0a76bcd1-ba5b-4dc4-9e30-2765f7a26b41.jpg,WC Cleanliness,0.870969176,Clean,0.46269843,0.46269843,,Flag for Manual Review (Low Confidence),Medium
+0bc82679-42ab-4355-885b-9c8a64084595.jpg,Floor (Cleaning),0.73968035,Dirty,0.461757988,0.461757988,,Flag for Manual Review (Low Confidence),Medium
+e102fecc-2d47-4bc5-82bb-18f16fe20b99.jpg,WC Cleanliness,0.888026178,Functional,0.459461629,0.459461629,,Flag for Manual Review (Low Confidence),Medium
+0bd1f3c4-9873-4ecd-a911-2d7a65f255df.jpg,Floor (Cleaning),0.897450507,Dirty,0.459195137,0.459195137,,Flag for Manual Review (Low Confidence),Medium
+40db653e-44dd-4498-8c1f-7d20b5002a83.jpg,WC Cleanliness,0.697853863,Clean,0.458031207,0.458031207,,Flag for Manual Review (Low Confidence),Medium
+99ccebbb-2234-4243-a724-0f03eeebd5ca.jpg,WC Cleanliness,0.884859979,Functional,0.457100958,0.457100958,,Flag for Manual Review (Low Confidence),Medium
+2e2b7c79-34f1-4a21-a186-6fbc6ad17444.jpg,WC Cleanliness,0.918057561,Clean,0.456493169,0.456493169,,Flag for Manual Review (Low Confidence),Medium
+c04bddec-2ff3-494d-b8fa-c37c246dfbe6.jpg,WC Cleanliness,0.877106249,Clean,0.452905416,0.452905416,,Flag for Manual Review (Low Confidence),Medium
+17526cd4-7d58-45bd-99bf-629417731cf8.jpg,WC Cleanliness,0.734074354,Clean,0.452415556,0.452415556,,Flag for Manual Review (Low Confidence),Medium
+a1a0a1c1-76c9-4b78-a92e-b1607c5d187a.jpg,WC Cleanliness,0.857695639,Functional,0.450952917,0.450952917,,Flag for Manual Review (Low Confidence),Medium
+3b227af2-f8de-4b82-bbf3-8d1d82b32314.jpg,WC Cleanliness,0.801605821,Maintained,0.449130654,0.449130654,,Flag for Manual Review (Low Confidence),Medium
+f45c1da4-e490-47e1-adb6-edc8547c914f.jpg,WC Cleanliness,0.791954458,Clean,0.449122339,0.449122339,,Flag for Manual Review (Low Confidence),Medium
+375c5b9c-a833-4db8-8399-c4ab7d48f232.jpg,WC Cleanliness,0.893718004,Functional,0.448071212,0.448071212,,Flag for Manual Review (Low Confidence),Medium
+2a2a7d48-2c29-46cd-816d-4a21379fb667.jpg,WC Cleanliness,0.897574961,Dirty,0.44630146,0.44630146,,Flag for Manual Review (Low Confidence),Medium
+0b1ede49-811c-4c23-bc40-576d82e9e2d3.jpg,WC Cleanliness,0.862561584,Clean,0.444195598,0.444195598,,Flag for Manual Review (Low Confidence),Medium
+da54b1ef-76ee-4368-8023-7c271ef61b6b.jpg,WC Cleanliness,0.852632165,Stained,0.440321773,0.440321773,,Flag for Manual Review (Low Confidence),Medium
+0dab1aa7-92f9-4a1b-8b27-7f98c9d5eef5.jpg,WC Cleanliness,0.904301167,Dirty,0.438281149,0.438281149,,Flag for Manual Review (Low Confidence),Medium
+0df1c9d6-37ac-461a-9c57-8ab6c105f954.jpg,WC Cleanliness,0.8512339,Clean,0.429959208,0.429959208,,Flag for Manual Review (Low Confidence),Medium
+c606aebe-8540-4869-8125-ba551c3d6d17.jpg,WC Cleanliness,0.873402953,Clean,0.425432086,0.425432086,,Flag for Manual Review (Low Confidence),Medium
+e441c0db-e95d-4ddd-967e-c2e35ca5ded8.jpg,WC Cleanliness,0.837047398,Functional,0.424906552,0.424906552,,Flag for Manual Review (Low Confidence),Medium
+0a4b7ece-7fb5-4c08-9ab0-9c2fd250c08c.jpg,WC Cleanliness,0.780721903,Dirty,0.41989854,0.41989854,,Flag for Manual Review (Low Confidence),Medium
+2f3e79c1-3ef1-443b-ae09-84100156c473.jpg,WC Cleanliness,0.895676911,Clean,0.419785917,0.419785917,,Flag for Manual Review (Low Confidence),Medium
+33d3a2c4-27de-49e3-9441-0dd532525a4b.jpg,WC Cleanliness,0.810479283,Clean,0.418992728,0.418992728,,Flag for Manual Review (Low Confidence),Medium
+0abd26fb-8585-4cc5-94c5-cc7f79a5ad5c.jpg,Light Fixture,0.407270521,Missing,0.418184131,0.418184131,,Flag for Manual Review (Low Confidence),Medium
+ea9a7509-babd-42d6-b061-b0fca75aea0f.jpg,WC Cleanliness,0.645513296,Maintained,0.416336983,0.416336983,,Flag for Manual Review (Low Confidence),Medium
+0b9f0095-aca6-482f-994b-3067172ba827.jpg,Door (Cleaning),0.708035171,Unclean,0.414993048,0.414993048,,Flag for Manual Review (Low Confidence),Medium
+16db1305-b13d-411a-badd-36a801965c40.jpg,WC Cleanliness,0.865815997,Functional,0.414321572,0.414321572,,Flag for Manual Review (Low Confidence),Medium
+a7090e0c-f68a-40b1-a18e-73e0e4e5ab3b.jpg,WC Cleanliness,0.662541389,Clean,0.41324991,0.41324991,,Flag for Manual Review (Low Confidence),Medium
+7089f5e6-d807-4ede-a198-4c279869562f.jpg,WC Cleanliness,0.831525803,Unclean,0.412130207,0.412130207,,Flag for Manual Review (Low Confidence),Medium
+0c1b98f8-d006-4b3c-add3-0a8b73d94d22.jpg,Water Tank Connection,0.276194572,Functional,0.409294277,0.409294277,,Flag for Manual Review (Low Confidence),Medium
+62333487-2790-4336-bae9-88227128c98b.jpg,WC Cleanliness,0.846059442,Functional,0.408455044,0.408455044,,Flag for Manual Review (Low Confidence),Medium
+fb448bbf-56c6-48d8-b74b-748a1391ef74.jpg,WC Cleanliness,0.786377668,Clean,0.406188935,0.406188935,,Flag for Manual Review (Low Confidence),Medium
+0b608fb8-3dfe-4c63-8eef-4ce13ce05739.jpg,Drainage (Chamber),0.288010597,Stable,0.4053514,0.4053514,,Flag for Manual Review (Low Confidence),Medium
+02c84aad-7966-4fc1-b582-e942521c8895.jpg,WC Cleanliness,0.825012565,Maintained,0.405152202,0.405152202,,Flag for Manual Review (Low Confidence),Medium
+b2a263f0-6570-4d8f-b0e1-8e400315bf21.jpg,WC Cleanliness,0.880187631,Unclean,0.404244691,0.404244691,,Flag for Manual Review (Low Confidence),Medium
+4985f24d-fa53-477e-a875-139db200f080.jpg,WC Cleanliness,0.846101284,Stained,0.402275592,0.402275592,,Flag for Manual Review (Low Confidence),Medium
+3c68c883-1fd0-4b2c-9e40-7635c1519854.jpg,WC Cleanliness,0.808127463,Unclean,0.401054144,0.401054144,,Flag for Manual Review (Low Confidence),Medium
+8068a427-7c58-4222-8523-773794dda93e.jpg,WC Cleanliness,0.85166353,Clean,0.398372859,0.398372859,,Flag for Manual Review (Low Confidence),Medium
+1799d6a4-ff0b-4a26-ac4f-de123ef02763.jpg,WC Cleanliness,0.564715385,Stained,0.397761047,0.397761047,,Flag for Manual Review (Low Confidence),Medium
+0c643b66-fa93-4278-895a-d31759854dd4.jpg,WC Cleanliness,0.798071086,Functional,0.397717327,0.397717327,,Flag for Manual Review (Low Confidence),Medium
+d2d58b38-f7ae-477e-9105-814661bd3da1.jpg,WC Cleanliness,0.852969766,Unclean,0.392627448,0.392627448,,Flag for Manual Review (Low Confidence),Medium
+b691a908-96af-40c3-b2da-ce73a015c2ff.jpg,WC Cleanliness,0.907152534,Stained,0.391701967,0.391701967,,Flag for Manual Review (Low Confidence),Medium
+4793fd74-7fa7-40b7-9b52-c1b6aefca256.jpg,WC Cleanliness,0.896304786,Unclean,0.386928767,0.386928767,,Flag for Manual Review (Low Confidence),Medium
+0b358cfd-d133-48ce-8248-d80b619e5517.jpg,Water Tank Connection,0.815323889,Stable,0.386393517,0.386393517,,Flag for Manual Review (Low Confidence),Medium
+ef2fdd3b-5975-43b8-a471-2418bdde984c.jpg,WC Cleanliness,0.872436523,Unclean,0.378973126,0.378973126,,Flag for Manual Review (Low Confidence),Medium
+1bb85a70-e2bf-4f00-85b9-8eecd0cb5404.jpg,WC Cleanliness,0.751524091,Maintained,0.375571847,0.375571847,,Flag for Manual Review (Low Confidence),Medium
+4665438a-e76f-40d1-b91b-c53876b9dd8c.jpg,WC Cleanliness,0.84713006,Unclean,0.371833891,0.371833891,,Flag for Manual Review (Low Confidence),Medium
+0abaa9bd-ba6a-4497-bf9a-5a512719fab4.jpg,WC Cleanliness,0.882070243,Unclean,0.366519809,0.366519809,,Flag for Manual Review (Low Confidence),Medium
+0b65c3be-47cb-49aa-9511-4806fe5428c4.jpg,WC Cleanliness,0.785530448,Clean,0.363072306,0.363072306,,Flag for Manual Review (Low Confidence),Medium
+3583c9af-826b-4279-96ab-6b596e017f90.jpg,WC Cleanliness,0.855024815,Functional,0.362918407,0.362918407,,Flag for Manual Review (Low Confidence),Medium
+00e8c584-b9b8-4ef4-8edd-b4dc102603f1.jpg,Pump & Moter,0.596940517,Stable,0.360285312,0.360285312,,Flag for Manual Review (Low Confidence),Medium
+548ebdb1-095f-40a9-9bd6-21d3dd4ef747.jpg,WC Cleanliness,0.903388262,Clean,0.359686285,0.359686285,,Flag for Manual Review (Low Confidence),Medium
+262e905a-db2a-406b-8327-11c82c94a78a.jpg,WC Cleanliness,0.869573593,Stained,0.359585881,0.359585881,,Flag for Manual Review (Low Confidence),Medium
+10e187d3-d6fa-417e-a336-0d9e39a3ada6.jpg,WC Cleanliness,0.738521457,Functional,0.357273549,0.357273549,,Flag for Manual Review (Low Confidence),Medium
+13b1e26a-bfd2-41f8-9266-e42a2640c3b4.jpg,WC Cleanliness,0.86191237,Clean,0.353839725,0.353839725,,Flag for Manual Review (Low Confidence),Medium
+debab66b-04a4-43da-91c4-4b57482ae00a.jpg,WC Cleanliness,0.898407221,Unclean,0.351049423,0.351049423,,Flag for Manual Review (Low Confidence),Medium
+0b173118-0ea7-4513-bb4f-e22bbd3cbb5d.jpg,Wall (Tile Cleaning),0.311053425,Functional,0.348525554,0.348525554,,Flag for Manual Review (Low Confidence),Medium
+88f11471-5ced-4a01-8b14-bab40b0973f1.jpg,WC Cleanliness,0.875011384,Stained,0.343886912,0.343886912,,Flag for Manual Review (Low Confidence),Medium
+0c78f626-4147-41f8-987d-88fa63090e28.jpg,Pump & Moter,0.286322236,Stable,0.343815565,0.343815565,,Flag for Manual Review (Low Confidence),Medium
+0aab7fba-e892-4649-99a7-9a4ca9252fea.jpg,Wall (Tile Cleaning),0.350813061,Dirty,0.339013666,0.339013666,,Flag for Manual Review (Low Confidence),Medium
+f5b63057-3dfc-4da8-8f4d-a448380e4896.jpg,WC Cleanliness,0.846131206,Unclean,0.338789761,0.338789761,,Flag for Manual Review (Low Confidence),Medium
+0a2e1bc4-0eb8-4aec-91a3-dcee69706fce.jpg,Drainage (Chamber),0.81066817,need repair,0.335668683,0.335668683,,Flag for Manual Review (Low Confidence),Medium
+5e27db25-a794-4d12-80ec-c08a07f50284.jpg,WC Cleanliness,0.859688103,Stained,0.33489579,0.33489579,,Flag for Manual Review (Low Confidence),Medium
+4fc30bf3-c46c-4945-bf50-4713f6605069.jpg,WC Cleanliness,0.546752632,Unclean,0.33485505,0.33485505,,Flag for Manual Review (Low Confidence),Medium
+0b87cb92-ae5c-49bc-9e32-a8dc6811a451.jpg,Wall (Tile Cleaning),0.798758328,Good,0.33442682,0.33442682,,Flag for Manual Review (Low Confidence),Medium
+619b3d91-3fac-48be-baf1-a220ebe90b29.jpg,WC Cleanliness,0.847982228,Stained,0.331767708,0.331767708,,Flag for Manual Review (Low Confidence),Medium
+0b3193a9-9f73-49cd-b530-2edb3b9b615d.jpg,Wall (Tile Cleaning),0.38770625,Functional,0.319520742,0.319520742,,Flag for Manual Review (Low Confidence),Medium
+09c0c701-92f1-4504-b5ed-3333d7845891.jpg,WC Cleanliness,0.873240471,Clean,0.318595827,0.318595827,,Flag for Manual Review (Low Confidence),Medium
+02556290-6b49-4fce-b3ce-0b292dd33e93.jpg,WC Cleanliness,0.871686578,Maintained,0.31478253,0.31478253,,Flag for Manual Review (Low Confidence),Medium
+0aeb2dc4-6706-4cff-9b24-1b633430d59b.jpg,WC Cleanliness,0.553144753,Dirty,0.31196779,0.31196779,,Flag for Manual Review (Low Confidence),Medium
+6d65a750-cdc8-455e-9c72-f3a45f40bfc4.jpg,WC Cleanliness,0.683683813,Dirty,0.304053724,0.304053724,,Flag for Manual Review (Low Confidence),Medium
+68aecb64-238d-495a-8a21-9760bd0b971b.jpg,Pump & Moter,0.29410404,Stable,0.300997466,0.300997466,,Flag for Manual Review (Low Confidence),Medium
+0aadd00c-442b-4b82-8fa8-1094471f8a66.jpg,Pump & Moter,0.323192358,Functional,0.296628982,0.296628982,,Flag for Manual Review (Low Confidence),Medium
+00d3fdea-3e09-4c27-9ee3-f6d21f8768dc.jpg,Pump & Moter,0.555868089,Stable,0.288426876,0.288426876,,Flag for Manual Review (Low Confidence),Medium
+00b4d93d-8590-41b5-a1de-17eabe7e0a13.jpg,Wall (Tile Cleaning),0.491511613,Stain,0.287274152,0.287274152,,Flag for Manual Review (Low Confidence),Medium
+8ac75726-f664-4b07-b2fc-0c8f8dcffb6e.jpg,WC Cleanliness,0.868436098,Dirty,0.278138965,0.278138965,,Flag for Manual Review (Low Confidence),Medium
+03699a8e-55c7-468b-b1dc-f9fb23eea604.jpg,Pump & Moter,0.377284288,Functional,0.256242394,0.256242394,,Flag for Manual Review (Low Confidence),Medium

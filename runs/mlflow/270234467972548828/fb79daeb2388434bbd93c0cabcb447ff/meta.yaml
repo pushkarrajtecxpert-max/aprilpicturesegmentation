@@ -1,0 +1,14 @@
+artifact_uri: file:D:/aprilpicturesegmentation/runs/mlflow/270234467972548828/fb79daeb2388434bbd93c0cabcb447ff/artifacts
+end_time: 1784193489906
+entry_point_name: ''
+experiment_id: '270234467972548828'
+lifecycle_stage: active
+run_id: fb79daeb2388434bbd93c0cabcb447ff
+run_name: Fan
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1784192798053
+status: 3
+tags: []
+user_id: DELL

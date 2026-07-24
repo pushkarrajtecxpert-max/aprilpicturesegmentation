@@ -1,0 +1,48 @@
+{
+  "version": "6.3.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "WC Cleanliness",
+      "points": [
+        [
+          795.0,
+          720.0
+        ],
+        [
+          795.0,
+          729.0
+        ],
+        [
+          819.0,
+          729.0
+        ],
+        [
+          819.0,
+          714.0
+        ],
+        [
+          800.0,
+          714.0
+        ],
+        [
+          800.0,
+          719.0
+        ],
+        [
+          799.0,
+          720.0
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "polygon",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "WC_Cleanliness_1_conf0.43.png",
+  "imageData": null,
+  "imageHeight": 730,
+  "imageWidth": 820
+}

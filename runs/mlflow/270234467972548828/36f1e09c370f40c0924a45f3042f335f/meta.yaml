@@ -1,0 +1,14 @@
+artifact_uri: file:D:/aprilpicturesegmentation/runs/mlflow/270234467972548828/36f1e09c370f40c0924a45f3042f335f/artifacts
+end_time: null
+entry_point_name: ''
+experiment_id: '270234467972548828'
+lifecycle_stage: active
+run_id: 36f1e09c370f40c0924a45f3042f335f
+run_name: Pipe
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1784279796271
+status: 1
+tags: []
+user_id: DELL

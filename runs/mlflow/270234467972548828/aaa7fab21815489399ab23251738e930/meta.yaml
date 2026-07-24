@@ -1,0 +1,14 @@
+artifact_uri: file:D:/aprilpicturesegmentation/runs/mlflow/270234467972548828/aaa7fab21815489399ab23251738e930/artifacts
+end_time: 1784530442070
+entry_point_name: ''
+experiment_id: '270234467972548828'
+lifecycle_stage: active
+run_id: aaa7fab21815489399ab23251738e930
+run_name: SwitchesAndBoard
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1784528548994
+status: 3
+tags: []
+user_id: DELL

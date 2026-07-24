@@ -1,0 +1,14 @@
+artifact_uri: file:D:/aprilpicturesegmentation/runs/mlflow/270234467972548828/fddfa85ecf194eddb8dd15dbfe849ff1/artifacts
+end_time: 1784186382707
+entry_point_name: ''
+experiment_id: '270234467972548828'
+lifecycle_stage: active
+run_id: fddfa85ecf194eddb8dd15dbfe849ff1
+run_name: Drainage (Chamber)
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1784183398335
+status: 3
+tags: []
+user_id: DELL

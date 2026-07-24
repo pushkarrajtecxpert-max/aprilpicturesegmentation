@@ -1,0 +1,7 @@
+path: \\?\D:\aprilpicturesegmentation\segmentation_output\YOLODataset
+train: images/train
+val: images/val
+test:
+
+names:
+    0: WC Cleanliness

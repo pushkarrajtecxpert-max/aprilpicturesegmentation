@@ -1,0 +1,14 @@
+artifact_uri: file:D:/aprilpicturesegmentation/runs/mlflow/270234467972548828/de7b51a14ff54636bbc38d66ea6b5fd8/artifacts
+end_time: null
+entry_point_name: ''
+experiment_id: '270234467972548828'
+lifecycle_stage: active
+run_id: de7b51a14ff54636bbc38d66ea6b5fd8
+run_name: Pump & Moter
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1784281509188
+status: 1
+tags: []
+user_id: DELL

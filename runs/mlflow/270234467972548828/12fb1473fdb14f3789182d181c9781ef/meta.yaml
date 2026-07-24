@@ -1,0 +1,14 @@
+artifact_uri: file:D:/aprilpicturesegmentation/runs/mlflow/270234467972548828/12fb1473fdb14f3789182d181c9781ef/artifacts
+end_time: 1784281857623
+entry_point_name: ''
+experiment_id: '270234467972548828'
+lifecycle_stage: active
+run_id: 12fb1473fdb14f3789182d181c9781ef
+run_name: Soap
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1784281856980
+status: 3
+tags: []
+user_id: DELL

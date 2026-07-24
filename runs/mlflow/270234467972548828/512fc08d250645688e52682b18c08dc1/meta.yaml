@@ -1,0 +1,14 @@
+artifact_uri: file:D:/aprilpicturesegmentation/runs/mlflow/270234467972548828/512fc08d250645688e52682b18c08dc1/artifacts
+end_time: 1784709658700
+entry_point_name: ''
+experiment_id: '270234467972548828'
+lifecycle_stage: active
+run_id: 512fc08d250645688e52682b18c08dc1
+run_name: Waste Disposal Records
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1784709658242
+status: 3
+tags: []
+user_id: DELL

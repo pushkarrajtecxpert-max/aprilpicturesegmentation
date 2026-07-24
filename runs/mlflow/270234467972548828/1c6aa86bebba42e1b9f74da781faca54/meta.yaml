@@ -1,0 +1,14 @@
+artifact_uri: file:D:/aprilpicturesegmentation/runs/mlflow/270234467972548828/1c6aa86bebba42e1b9f74da781faca54/artifacts
+end_time: 1784191228368
+entry_point_name: ''
+experiment_id: '270234467972548828'
+lifecycle_stage: active
+run_id: 1c6aa86bebba42e1b9f74da781faca54
+run_name: Entrance Gate
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1784190297646
+status: 3
+tags: []
+user_id: DELL

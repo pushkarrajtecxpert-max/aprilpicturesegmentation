@@ -1,0 +1,14 @@
+artifact_uri: file:D:/aprilpicturesegmentation/runs/mlflow/270234467972548828/1355b045359e4f64922852f12547ef0b/artifacts
+end_time: 1784190077283
+entry_point_name: ''
+experiment_id: '270234467972548828'
+lifecycle_stage: active
+run_id: 1355b045359e4f64922852f12547ef0b
+run_name: Duster
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1784189171437
+status: 3
+tags: []
+user_id: DELL

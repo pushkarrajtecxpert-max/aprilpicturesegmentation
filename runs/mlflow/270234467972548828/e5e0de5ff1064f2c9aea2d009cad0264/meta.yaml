@@ -1,0 +1,14 @@
+artifact_uri: file:D:/aprilpicturesegmentation/runs/mlflow/270234467972548828/e5e0de5ff1064f2c9aea2d009cad0264/artifacts
+end_time: 1784531815505
+entry_point_name: ''
+experiment_id: '270234467972548828'
+lifecycle_stage: active
+run_id: e5e0de5ff1064f2c9aea2d009cad0264
+run_name: ToiletBrush
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1784531083925
+status: 3
+tags: []
+user_id: DELL

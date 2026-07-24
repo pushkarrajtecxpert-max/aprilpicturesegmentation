@@ -1,0 +1,14 @@
+artifact_uri: file:D:/aprilpicturesegmentation/runs/mlflow/270234467972548828/ae0e1c9381ea4d59a838e846f98ee779/artifacts
+end_time: 1784537785795
+entry_point_name: ''
+experiment_id: '270234467972548828'
+lifecycle_stage: active
+run_id: ae0e1c9381ea4d59a838e846f98ee779
+run_name: Toilet Encroachment
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1784537785495
+status: 3
+tags: []
+user_id: DELL

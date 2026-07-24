@@ -1,0 +1,8 @@
+artifact_location: file:D:/aprilpicturesegmentation/runs/mlflow/270234467972548828
+creation_time: 1784180853374
+experiment_id: '270234467972548828'
+last_update_time: 1784180853374
+lifecycle_stage: active
+name: D:/top_accuracy_training_segmentation/runs/segment
+trace_location: null
+workspace: default
