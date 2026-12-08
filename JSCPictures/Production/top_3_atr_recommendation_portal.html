@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ATR Photo Recommendations</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: "Segoe UI", Arial, sans-serif;
+      background: #f3f6fb;
+      color: #17233b;
+      --muted: #627087;
+      --line: #dfe5ee;
+      --blue: #285dcc;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    header { background: #17233b; color: white; padding: 22px max(20px, calc((100% - 1120px) / 2)); }
+    header h1 { margin: 0 0 5px; font-size: 23px; }
+    header p { margin: 0; color: #c9d4e5; }
+    main { max-width: 1120px; margin: 22px auto; padding: 0 16px 36px; }
+    .panel { background: white; border: 1px solid var(--line); border-radius: 12px; padding: 18px; margin-bottom: 16px; }
+    .grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+    label { display: grid; gap: 6px; color: var(--muted); font-size: 13px; }
+    input, button { font: inherit; }
+    input[type="text"], input[type="url"], input[type="file"] {
+      width: 100%; padding: 10px; border: 1px solid var(--line); border-radius: 7px; color: #17233b; background: white;
+    }
+    .wide { grid-column: 1 / -1; }
+    button { border: 0; border-radius: 7px; padding: 11px 16px; background: var(--blue); color: white; font-weight: 600; cursor: pointer; }
+    button:disabled { opacity: .6; cursor: wait; }
+    .hint, #status { color: var(--muted); font-size: 13px; }
+    #status { margin-top: 12px; white-space: pre-wrap; }
+    #status.error { color: #b42318; }
+    .summary { display: flex; flex-wrap: wrap; gap: 12px; align-items: baseline; }
+    .summary strong { font-size: 19px; }
+    .badge {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 700;
+    }
+    .badge.Positive { background: #e1f4e8; color: #157f3b; }
+    .badge.Negative { background: #fdeceb; color: #b42318; }
+    .badge.Neutral { background: #fff3d4; color: #8a5a00; }
+    .badge.Unknown { background: #eceef3; color: #475467; }
+    .not-negative {
+      padding: 14px;
+      border: 1px solid #f3c6c2;
+      border-radius: 8px;
+      background: #fff5f4;
+      color: #b42318;
+    }
+    .cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+    .card { overflow: hidden; border: 1px solid var(--line); border-radius: 10px; background: white; }
+    .card img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; background: #e9edf4; }
+    .card .meta { padding: 12px; font-size: 13px; color: var(--muted); }
+    .card .meta strong { display: block; color: #17233b; margin-bottom: 6px; }
+    .card a { color: var(--blue); overflow-wrap: anywhere; }
+    pre { white-space: pre-wrap; overflow-wrap: anywhere; max-height: 380px; overflow: auto; background: #f6f8fb; padding: 12px; border-radius: 8px; }
+    @media (max-width: 760px) { .grid, .cards { grid-template-columns: 1fr; } .wide { grid-column: auto; } }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>ATR Photo Recommendations</h1>
+    <p>Select a JSC, parameter, and zone to find matching ATR photos.</p>
+  </header>
+  <main>
+    <form id="request-form" class="panel">
+      <div class="grid">
+        <label>JSC (required)
+          <select name="jsc" required><option value="">Select a JSC</option></select>
+        </label>
+        <label>Parameter (required)
+          <select name="parameter" required><option value="">Select a parameter</option></select>
+        </label>
+        <label>Zone (required)
+          <select name="zone" required><option value="">Select a zone</option></select>
+        </label>
+        <label class="wide">API base URL
+          <input id="api-base" type="url">
+          <span class="hint">Leave this as the running API server address, usually http://127.0.0.1:8000.</span>
+        </label>
+        <div class="wide"><button id="submit" type="submit">Find ATR photos</button></div>
+      </div>
+      <div id="status" role="status" aria-live="polite"></div>
+    </form>
+
+    <section id="results" class="panel" hidden>
+      <div class="summary">
+        <strong id="predicted-parameter"></strong>
+        <span id="recommendation-count" class="hint"></span>
+      </div>
+      <div id="cards" class="cards"></div>
+    </section>
+  </main>
+  <script>
+    (() => {
+      const form = document.getElementById("request-form");
+      const status = document.getElementById("status");
+      const button = document.getElementById("submit");
+      const results = document.getElementById("results");
+      const base = document.getElementById("api-base");
+      base.value = location.protocol === "file:" || location.origin === "null"
+        ? "http://127.0.0.1:8000" : location.origin;
+
+      function addText(parent, tag, text) {
+        const node = document.createElement(tag);
+        node.textContent = text == null ? "" : String(text);
+        parent.append(node);
+        return node;
+      }
+
+      function showRecommendations(data) {
+        document.getElementById("predicted-parameter").textContent =
+          `ATR photos: ${data.parameter_filter} · ${data.jsc_filter} · ${data.zone_filter}`;
+        document.getElementById("recommendation-count").textContent =
+          `${data.recommendation_count} matching ATR photo(s)`;
+        const cards = document.getElementById("cards");
+        cards.replaceChildren();
+        (data.recommendations || []).forEach((item, index) => {
+          const card = document.createElement("article");
+          card.className = "card";
+          const imageUrl = String(item.BlobURL || "");
+          if (imageUrl.startsWith("https://")) {
+            const image = document.createElement("img");
+            image.src = imageUrl;
+            image.alt = `ATR recommendation ${index + 1}`;
+            image.loading = "lazy";
+            image.referrerPolicy = "no-referrer";
+            card.append(image);
+          }
+          const meta = document.createElement("div");
+          meta.className = "meta";
+          addText(meta, "strong", `${index + 1}. ${item.ParameterName || data.parameter_filter}`);
+          addText(meta, "div", `${item.DomainName || "Domain not returned"} · ${item.JSCName || "JSC not returned"}`);
+          addText(meta, "div", `Zone: ${item.ZoneName || data.zone_filter}`);
+          addText(meta, "div", `Positive rating: ${item.PredictedRating || "Positive"} · confidence: ${item.Confidence ?? "—"}%`);
+          addText(meta, "div", `Audit: ${item.AuditMonth || "—"} · Cycle: ${item.AuditCycle || "—"}`);
+          if (imageUrl.startsWith("https://")) {
+            const link = addText(meta, "a", "Open ATR photo");
+            link.href = imageUrl;
+            link.target = "_blank";
+            link.rel = "noopener noreferrer";
+          }
+          card.append(meta);
+          cards.append(card);
+        });
+        if (!data.recommendations?.length) {
+          addText(cards, "p", "No positive ATR photos matched these filters.");
+        }
+        results.hidden = false;
+      }
+
+      form.addEventListener("submit", async (event) => {
+        event.preventDefault();
+        const apiBase = base.value.trim().replace(/\/+$/, "");
+        if (!apiBase) {
+          status.textContent = "Enter the API base URL.";
+          status.classList.add("error");
+          return;
+        }
+        const body = new FormData(form);
+        status.classList.remove("error");
+        status.textContent = "Retrieving ATR photos…";
+        results.hidden = true;
+        button.disabled = true;
+        try {
+          const response = await fetch(`${apiBase}/recommendations/top-3`, {
+            method: "POST",
+            body
+          });
+          const payload = await response.json().catch(() => ({}));
+          if (!response.ok) {
+            const detail = payload.detail || `Request failed with HTTP ${response.status}.`;
+            throw new Error(typeof detail === "string" ? detail : JSON.stringify(detail));
+          }
+          showRecommendations(payload);
+          status.textContent = "ATR photo search completed.";
+        } catch (error) {
+          status.classList.add("error");
+          status.textContent = `${error.message}\nCheck that the API is running and that the browser can access it.`;
+        } finally {
+          button.disabled = false;
+        }
+      });
+
+      async function loadFilterOptions() {
+        const apiBase = base.value.trim().replace(/\/+$/, "");
+        if (!apiBase) return;
+        status.textContent = "Loading JSC, parameter, and zone options…";
+        try {
+          const response = await fetch(`${apiBase}/recommendations/filters`);
+          const options = await response.json().catch(() => ({}));
+          if (!response.ok) {
+            throw new Error(options.detail || `Filter request failed with HTTP ${response.status}.`);
+          }
+          const fields = {
+            jsc: ["jscs", "Select a JSC"],
+            parameter: ["parameters", "Select a parameter"],
+            zone: ["zones", "Select a zone"]
+          };
+          Object.entries(fields).forEach(([name, [key, placeholderText]]) => {
+            const select = form.elements.namedItem(name);
+            const placeholder = document.createElement("option");
+            placeholder.value = "";
+            placeholder.textContent = placeholderText;
+            select.replaceChildren(placeholder);
+            (options[key] || []).forEach((value) => {
+              const option = document.createElement("option");
+              option.value = value;
+              option.textContent = value;
+              select.append(option);
+            });
+          });
+          status.textContent = "Filter options loaded from ATR_csv.csv.";
+        } catch (error) {
+          status.classList.add("error");
+          status.textContent = `Could not load filter options: ${error.message}`;
+        }
+      }
+
+      base.addEventListener("change", loadFilterOptions);
+      loadFilterOptions();
+    })();
+  </script>
+</body>
+</html>
