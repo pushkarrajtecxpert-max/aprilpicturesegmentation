@@ -1,0 +1,123 @@
+from __future__ import annotations
+
+OBJECT_TO_PARAMETERS = {
+    "Bin": [("Bin", "Surface", "Sanitary Hygiene", "Cleanliness & Hygiene", 1.0)],
+    "Bleaching Powder": [("Bleaching Powder", "Floor Care", "Cleaning Materials", "Material", 1.0)],
+    "Board": [("JSC Name & Code Plate / Board", "Regulatory", "Statuary compliance", "Compliance & Governance", 1.0)],
+    "Broom": [("Broom", "Floor Care", "Cleaning Materials", "Material", 1.0)],
+    "Bulb": [("Light Fixture", "Appliances", "Electric Fixtures Appliances", "Electricity", 1.0)],
+    "Door": [
+        ("Door (Cleaning)", "Hygiene compliance", "Cleanliness & Hygiene compliance", "Cleanliness & Hygiene", 1.0),
+        ("WC Condition", "Toilet Appliances", "Sanitary chinaware appliances", "Civil Repair & Maintenance", 1.0),
+    ],
+    "Door Bolt": [("Bolting", "Protective Gear", "User Safety", "WC Doors, Gates & Bolting", 1.0)],
+    "Door Handle": [("Door & Door Lock", "Protective Gear", "User Safety", "WC Doors, Gates & Bolting", 1.0)],
+    "Door Lock": [("Door & Door Lock", "Protective Gear", "User Safety", "WC Doors, Gates & Bolting", 1.0)],
+    "Drainage chamber": [
+        ("Drainage (Chamber)", "Drainage Condition", "Drainage & Disposal", "Disposal - Drainage & Chambers", 1.0),
+        ("Manhole Cover & Chamber", "Drainage Condition", "Drainage & Disposal", "Disposal - Drainage & Chambers", 1.0),
+    ],
+    "Duster": [("Duster", "Floor Care", "Cleaning Materials", "Material", 1.0)],
+    "Electric Panel": [
+        ("Electric Panel", "Appliances", "Electric Fixtures Appliances", "Electricity", 1.0),
+        ("Power supply", "Electricity connection", "Electric Service", "Electricity", 1.0),
+    ],
+    "ElectricityMeter": [
+        ("Power supply", "Electricity connection", "Electric Service", "Electricity", 1.0),
+        ("Water Meter", "Water Supply", "Plumbing & Water supply", "Water Supply & Arrangements", 0.18),
+    ],
+    "Entrance Gate": [("Entrance Gate", "Protective Gear", "User Safety", "WC Doors, Gates & Bolting", 1.0)],
+    "Fan": [
+        ("Fan", "Appliances", "Electric Fixtures Appliances", "Electricity", 1.0),
+        ("Ventilation", "Ventilation", "Ventilation", "Adequate Ventilation Facility", 1.0),
+    ],
+    "Floor": [
+        ("Floor (Cleaning)", "Hygiene compliance", "Cleanliness & Hygiene compliance", "Cleanliness & Hygiene", 1.0),
+        ("Floor Marble/Tiles", "Finishing", "Civil", "Civil Repair & Maintenance", 1.0),
+        ("Drainage (Slope)", "Drainage Condition", "Drainage & Disposal", "Disposal - Drainage & Chambers", 1.0),
+    ],
+    "Mirror": [
+        ("Mirror", "Accessories", "Sanitary Fixtures", "Civil Repair & Maintenance", 1.0),
+        ("Mirror Cleanliness", "Surface", "Sanitary Hygiene", "Cleanliness & Hygiene", 1.0),
+    ],
+    "Pipe": [
+        ("Drainage (Pipe)", "Drainage Condition", "Drainage & Disposal", "Disposal - Drainage & Chambers", 1.0),
+        ("Rain Water Pipe", "water fitting", "Plumbing & water fitting", "Water Supply & Arrangements", 1.0),
+        ("Wiring & Piping", "Appliances", "Electric Fixtures Appliances", "Electricity", 1.0),
+    ],
+    "Pump & Moter": [("Pump & Moter", "Appliances", "Electric Fixtures Appliances", "Electricity", 1.0)],
+    "Signage Visibility": [("Signage Visibility", "Access Route", "General external Issues", "Core Operational Standards", 1.0)],
+    "Switches and Board": [
+        ("Switches and Board", "Appliances", "Electric Fixtures Appliances", "Electricity", 1.0),
+        ("Power supply", "Electricity connection", "Electric Service", "Electricity", 1.0),
+    ],
+    "Tap": [
+        ("Tap", "Water Fixtures", "Plumbing & Water supply", "Water Supply & Arrangements", 1.0),
+        ("Water Supply", "Water Supply", "Plumbing & Water supply", "Water Supply & Arrangements", 1.0),
+    ],
+    "Urinal": [
+        ("Urinal Cleanliness", "Fixture Hygiene", "Sanitary Hygiene", "Cleanliness & Hygiene", 1.0),
+        ("Urinal Condition", "Toilet Appliances", "Sanitary chinaware appliances", "Civil Repair & Maintenance", 1.0),
+    ],
+    "WC Cleanliness": [
+        ("WC Cleanliness", "Hygiene Care", "Sanitary Hygiene", "Cleanliness & Hygiene", 1.0),
+        ("WC Condition", "Toilet Appliances", "Sanitary chinaware appliances", "Civil Repair & Maintenance", 1.0),
+    ],
+    "Wall": [
+        ("Wall (Tile Cleaning)", "Hygiene compliance", "Cleanliness & Hygiene compliance", "Cleanliness & Hygiene", 0.72),
+        ("Wall Finish (Plaster/Other)", "Masonary & structure", "Civil", "Civil Repair & Maintenance", 1.0),
+        ("Paint ( wall,door, window etc.)", "Finishing", "Civil", "Civil Repair & Maintenance", 1.0),
+    ],
+    "Wall Tile": [
+        ("Wall Tiles", "Finishing", "Civil", "Civil Repair & Maintenance", 1.0),
+        ("Wall (Tile Cleaning)", "Hygiene compliance", "Cleanliness & Hygiene compliance", "Cleanliness & Hygiene", 1.0),
+    ],
+    "Wash Basin": [
+        ("Wash Basin", "Basins", "Sanitary Fixtures", "Civil Repair & Maintenance", 1.0),
+        ("Wash Basin", "Surface", "Sanitary Hygiene", "Cleanliness & Hygiene", 1.0),
+        ("Handwash", "Reusable Items", "Cleaning Materials", "Material", 1.0),
+    ],
+    "Water Supply": [
+        ("Water Supply", "Water Supply", "Plumbing & Water supply", "Water Supply & Arrangements", 1.0),
+        ("Water Meter", "Water Supply", "Plumbing & Water supply", "Water Supply & Arrangements", 1.0),
+    ],
+    "Water Tank Connection": [("Water Tank Connection", "Water Storage", "Plumbing & Water supply", "Water Supply & Arrangements", 1.0)],
+    "Wiper": [("Wiper", "Floor Care", "Cleaning Materials", "Material", 1.0)],
+}
+
+RATING_MODEL_FOLDERS = {
+    "Bin": "Bin_model",
+    "Light Fixture": "Light Fixture_model",
+    "Door (Cleaning)": "Door (Cleaning)_model",
+    "WC Condition": "WC Condition_model",
+    "Bolting": "Bolting_model",
+    "Door & Door Lock": "Door & Door Lock_model",
+    "Drainage (Chamber)": "Drainage (Chamber)_model",
+    "Manhole Cover & Chamber": "Manhole Cover & Chamber_model",
+    "Electric Panel": "Electric Panel_model",
+    "Power supply": "Power supply_model",
+    "Entrance Gate": "Entrance Gate_model",
+    "Fan": "Fan_model",
+    "Floor (Cleaning)": "Floor (Cleaning)_model",
+    "Floor Marble/Tiles": "Floor Marble_Tiles_model",
+    "Drainage (Slope)": "Drainage (Slope)_model",
+    "Mirror": "Mirror_model",
+    "Mirror Cleanliness": "Mirror Cleanliness_model",
+    "Drainage (Pipe)": "Drainage (Pipe)_model",
+    "Rain Water Pipe": "Rain Water Pipe_model",
+    "Pump & Moter": "Pump & Moter_model",
+    "Signage Visibility": "Signage Visibility_model",
+    "Switches and Board": "Switches and Board_model",
+    "Tap": "Tap_model",
+    "Water Supply": "Water Supply_model",
+    "Toilet Cleaner (Harpic)": "Toilet Cleaner (Harpic)_model",
+    "Urinal Condition": "Urinal Condition_model",
+    "Urinal Cleanliness": "Urinal Cleanliness_model",
+    "WC Cleanliness": "WC Cleanliness_model",
+    "Wall (Tile Cleaning)": "Wall (Tile Cleaning)_model",
+    "Wall Finish (Plaster/Other)": "Wall Finish (Plaster_Other)_model",
+    "Wall Tiles": "Wall Tiles_model",
+    "Wash Basin": "Wash Basin_model",
+    "Water Tank Connection": "Water Tank Connection_model",
+    "Wiper": "Wiper_model",
+}
