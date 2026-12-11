@@ -1,0 +1,39 @@
+ Volume in drive D has no label.
+ Volume Serial Number is 68BF-E6C7
+
+ Directory of D:\top_accuracy_training_segmentation\runs\segment
+
+14-09-2026  07:05    <DIR>          .
+14-09-2026  07:05    <DIR>          ..
+03-08-2026  05:22    <DIR>          all_parameter_new
+15-07-2026  06:51    <DIR>          Bin
+15-07-2026  07:24    <DIR>          Bleaching Powder
+15-07-2026  07:38    <DIR>          Bolting
+16-07-2026  02:13    <DIR>          Broom
+08-07-2026  07:58    <DIR>          Door (Cleaning)1
+16-07-2026  03:19    <DIR>          Drainage (Chamber)
+16-07-2026  04:21    <DIR>          Duster
+06-07-2026  01:51    <DIR>          Electric Panel
+16-07-2026  04:40    <DIR>          Entrance Gate
+16-07-2026  05:18    <DIR>          Fan
+14-09-2026  06:37             1,050 filelist.txt
+14-09-2026  07:05                 0 filelist1.txt
+16-07-2026  06:02    <DIR>          Floor Cleaning
+07-07-2026  06:46    <DIR>          Light Fixture
+17-07-2026  04:51    <DIR>          Mirror
+17-07-2026  05:18    <DIR>          Pipe
+07-07-2026  02:50    <DIR>          Power supply
+17-07-2026  05:46    <DIR>          Pump & Moter
+17-07-2026  05:48    <DIR>          Signage Visibility
+17-07-2026  05:50    <DIR>          Soap
+20-07-2026  02:54    <DIR>          SwitchesAndBoard
+20-07-2026  04:48    <DIR>          Toilet Cleaner (Harpic)
+20-07-2026  04:51    <DIR>          Toilet Encroachment
+20-07-2026  03:16    <DIR>          ToiletBrush
+21-07-2026  01:06    <DIR>          Wall (Tile Cleaning)
+22-07-2026  02:26    <DIR>          Wall Tile
+22-07-2026  03:04    <DIR>          Wash Basin
+22-07-2026  04:40    <DIR>          Waste Disposal Records
+02-07-2026  02:26    <DIR>          WC Cleanliness
+               2 File(s)          1,050 bytes
+              30 Dir(s)  15,769,006,080 bytes free
