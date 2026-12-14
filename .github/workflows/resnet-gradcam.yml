@@ -51,7 +51,8 @@ jobs:
             --model-path "$MODEL_PATH_INPUT" \
             --output-dir gradcam-output \
             --csv-path gradcam-output/results.csv \
-            --max-images "$MAX_IMAGES_INPUT"
+            --max-images "$MAX_IMAGES_INPUT" \
+            --allow-unsafe-load
 
       - name: Upload Grad-CAM results
         uses: actions/upload-artifact@v4

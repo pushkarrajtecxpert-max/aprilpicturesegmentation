@@ -28,11 +28,16 @@ def parse_args():
     parser.add_argument("--csv-path", type=Path, default=PROJECT_ROOT / "gradcam-output/results.csv")
     parser.add_argument("--confidence", type=float, default=0.25)
     parser.add_argument("--max-images", type=int, default=0)
+    parser.add_argument("--allow-unsafe-load", action="store_true",
+                        help="Load a trusted checkpoint with torch.load(weights_only=False).")
     return parser.parse_args()
 
 
-def load_model(path):
-    ckpt = torch.load(path, map_location="cpu", weights_only=True)
+def load_model(path, allow_unsafe_load=False):
+    if allow_unsafe_load:
+        ckpt = torch.load(path, map_location="cpu", weights_only=False)
+    else:
+        ckpt = torch.load(path, map_location="cpu", weights_only=True)
     model = models.resnet50(weights=None, num_classes=ckpt["num_classes"])
     model.load_state_dict(ckpt["model_state_dict"])
     return model.eval(), ckpt["class_names"], ckpt["image_size"]
@@ -86,7 +91,7 @@ def main():
     output_dir = args.output_dir.resolve()
     csv_path = args.csv_path.resolve()
 
-    model, names, size = load_model(model_path)
+    model, names, size = load_model(model_path, args.allow_unsafe_load)
     cam_fn = GradCAM(model, model.layer4[-1])
     tf = transforms.Compose([
         transforms.Resize((size, size)),
