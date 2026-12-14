@@ -1,0 +1,25 @@
+ Volume in drive D has no label.
+ Volume Serial Number is 68BF-E6C7
+
+ Directory of D:\Sachin\Sep-2026_Resnet
+
+23-09-2026  04:42    <DIR>          .
+23-09-2026  04:42    <DIR>          ..
+23-09-2026  01:38    <DIR>          Bin_model
+23-09-2026  01:38    <DIR>          Bolting_model
+18-09-2026  02:00    <DIR>          Door (Cleaning)_model
+23-09-2026  01:38    <DIR>          Entrance Gate_model
+23-09-2026  04:42                 0 filelist.txt
+23-09-2026  01:38    <DIR>          Floor (Cleaning)_model
+23-09-2026  01:38    <DIR>          Floor Marble_Tiles_split
+23-09-2026  01:38    <DIR>          Floor Trap_split
+23-09-2026  01:38    <DIR>          Flush Tank_split
+23-09-2026  01:38    <DIR>          Jet Spray_split
+23-09-2026  01:38    <DIR>          Light Fixture_split
+23-09-2026  01:39    <DIR>          Pump & Moter_split
+20-08-2026  03:19        94,364,131 resnet50_best.pth
+23-09-2026  01:39    <DIR>          Switches and Board_split
+20-08-2026  05:51             2,033 training_history.csv
+23-09-2026  01:39    <DIR>          Wall Finish (Plaster_Other)_split
+               3 File(s)     94,366,164 bytes
+              15 Dir(s)   2,794,893,312 bytes free

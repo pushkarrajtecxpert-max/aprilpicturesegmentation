@@ -1,0 +1,62 @@
+name: ResNet Grad-CAM
+
+on:
+  workflow_dispatch:
+    inputs:
+      image_path:
+        description: Repository-relative image file or directory
+        required: false
+        default: sample_test_pictures
+        type: string
+      model_path:
+        description: Repository-relative .pth checkpoint
+        required: false
+        default: top_accuracy_training_resnet/Sep-2026_Resnet/Bin_model/resnet50_best.pth
+        type: string
+      max_images:
+        description: Maximum images to process (0 means all)
+        required: false
+        default: "5"
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  gradcam:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: Install Grad-CAM dependencies
+        run: python -m pip install torch torchvision pillow matplotlib numpy
+
+      - name: Run Grad-CAM interpretation
+        env:
+          IMAGE_PATH_INPUT: ${{ inputs.image_path }}
+          MODEL_PATH_INPUT: ${{ inputs.model_path }}
+          MAX_IMAGES_INPUT: ${{ inputs.max_images }}
+        run: |
+          python run_resnet_gradcam.py \
+            --image-path "$IMAGE_PATH_INPUT" \
+            --model-path "$MODEL_PATH_INPUT" \
+            --output-dir gradcam-output \
+            --csv-path gradcam-output/results.csv \
+            --max-images "$MAX_IMAGES_INPUT"
+
+      - name: Upload Grad-CAM results
+        uses: actions/upload-artifact@v4
+        with:
+          name: resnet-gradcam-results-${{ github.run_id }}
+          path: gradcam-output
+          if-no-files-found: error
+          retention-days: 14

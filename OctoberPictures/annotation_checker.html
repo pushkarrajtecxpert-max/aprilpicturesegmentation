@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Annotation checker</title>
+<style>
+:root{--bg:#f3f3f1;--panel:#fff;--text:#1c1d1f;--mut:#6a6c70;--line:#d8d9d6;--acc:#0b6bcb;--bad:#c4321c;--ok:#1f8a4c;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--bg:#141516;--panel:#1d1f21;--text:#e8e9ea;--mut:#9a9da1;--line:#33363a;--acc:#5aa2f5;--bad:#f06a52;--ok:#4cc27f;color-scheme:dark}}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0}
+body{background:var(--bg);color:var(--text);font:14px/1.4 "Segoe UI",system-ui,sans-serif;display:flex;flex-direction:column}
+header{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:10px 14px;background:var(--panel);border-bottom:1px solid var(--line)}
+header h1{font-size:15px;font-weight:600;margin:0 8px 0 0}
+button,select{font:inherit;color:var(--text);background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:6px 11px;cursor:pointer}
+button:hover,select:hover{border-color:var(--acc)}
+button:focus-visible,select:focus-visible,.row:focus-visible{outline:2px solid var(--acc);outline-offset:1px}
+button:disabled{opacity:.45;cursor:default}
+button.primary{background:var(--acc);border-color:var(--acc);color:#fff}
+button.accept{background:var(--ok);border-color:var(--ok);color:#fff;font-weight:600}
+button.on{border-color:var(--acc);color:var(--acc)}
+#count{color:var(--mut);margin-left:auto}
+main{flex:1;display:grid;grid-template-columns:300px 1fr;min-height:0}
+#list{overflow:auto;background:var(--panel);border-right:1px solid var(--line)}
+.row{display:flex;gap:8px;align-items:center;padding:7px 12px;border-bottom:1px solid var(--line);cursor:pointer}
+.row .n{flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.row.sel{background:color-mix(in srgb,var(--acc) 16%,transparent)}
+.tag{font-size:12px;color:var(--mut)}
+.tag.bad{color:var(--bad)}
+.flag{color:var(--bad);font-weight:700;width:12px}
+#stage{display:flex;flex-direction:column;min-width:0;min-height:0}
+#view{flex:1;display:flex;align-items:center;justify-content:center;padding:12px;min-height:0;overflow:hidden}
+canvas{max-width:100%;max-height:100%;border-radius:4px;box-shadow:0 0 0 1px var(--line)}
+#info{padding:10px 14px;border-top:1px solid var(--line);background:var(--panel);min-height:64px}
+#info b{font-weight:600}
+#msg{padding:6px 14px;background:var(--panel);border-top:1px solid var(--line);color:var(--mut);min-height:30px}
+.chip{display:inline-block;margin:3px 6px 0 0;padding:1px 8px;border-radius:10px;font-size:12px;color:#fff}
+#empty{color:var(--mut);text-align:center;max-width:460px}
+@media (max-width:760px){main{grid-template-columns:1fr;grid-template-rows:180px 1fr}#list{border-right:0;border-bottom:1px solid var(--line)}}
+</style>
+</head>
+<body>
+<header>
+  <h1>Annotation checker</h1>
+  <button id="bOpen" class="primary">Open by_actual folder</button>
+  <select id="param" aria-label="Parameter folder"></select>
+  <select id="filter" aria-label="Filter">
+    <option value="all">All images</option>
+    <option value="present">All pictures, not missing</option>
+    <option value="empty">No polygons</option>
+    <option value="low">Low confidence (under 0.40)</option>
+    <option value="multi">More than one polygon</option>
+    <option value="flag">Flagged</option>
+    <option value="missing">Missing pictures</option>
+  </select>
+  <button id="bPoly" class="on" title="Key H">Polygons</button>
+  <button id="bLbl" class="on" title="Key L">Labels</button>
+  <button id="bFlag" title="Key F">Flag for fixing</button>
+  <button id="bAcc" class="accept" title="Key Y" disabled>Accept for retraining</button>
+  <button id="bUndo" title="Key Z" disabled>Undo accept</button>
+  <button id="bReload" disabled>Reload folder</button>
+  <button id="bExp">Export flagged</button>
+  <span id="count"></span>
+</header>
+<main>
+  <div id="list" role="listbox" aria-label="Images"></div>
+  <section id="stage">
+    <div id="view"><p id="empty">Open the by_actual folder, the one that contains a folder for each parameter (Bin, Fan, Light_Fixture and so on). Accepted images move to by_actual/accepted/&lt;parameter&gt;. Files are read and moved in this browser, nothing is uploaded.</p><canvas id="cv" hidden></canvas></div>
+    <div id="info">Keys: A / D or arrows to move, Y to accept, Z to undo, F to flag, H hides polygons, L hides labels.</div>
+    <div id="msg" role="status"></div>
+  </section>
+</main>
+<script>
+const $=s=>document.querySelector(s);
+const cv=$("#cv"),ctx=cv.getContext("2d");
+const IMG=/\.(jpe?g|png|bmp|webp)$/i,LOW=0.40;
+let root=null,dirs={},counts={},curParam="",items=[],view=[],cur=-1,showPoly=true,showLbl=true;
+let flags=new Set(),url=null,img=new Image(),undo=[],nAcc=0,tok=0,report={};
+const safe=p=>p.replace(/[\\/:*?"<>|&]/g,"-").replace(/ /g,"_");
+const colors={},pal=["#e6194b","#2e9e4f","#3b6fe0","#f58231","#9b3fc0","#12a5a5","#d81bb5","#9a6324","#7d8a00","#c0392b"];
+const colorOf=l=>colors[l]||(colors[l]=pal[Object.keys(colors).length%pal.length]);
+const confOf=s=>{const m=/conf\s+([\d.]+)/.exec(s.description||"");return m?parseFloat(m[1]):null};
+const minConf=it=>{const c=it.shapes.map(confOf).filter(x=>x!=null);return c.length?Math.min(...c):null};
+const msg=t=>$("#msg").textContent=t;
+const nat=(a,b)=>a[0].localeCompare(b[0],undefined,{numeric:true});
+
+$("#bOpen").onclick=async()=>{
+  if(!window.showDirectoryPicker){msg("This browser cannot move files. Open the page in Chrome or Edge.");return}
+  try{root=await showDirectoryPicker({mode:"readwrite"})}catch(_){return}
+  await scan();
+};
+
+async function scan(){
+  dirs={};counts={};let direct=0;
+  for await(const [n,h] of root.entries()){
+    if(h.kind==="file"&&IMG.test(n))direct++;
+    else if(h.kind==="directory"&&n.toLowerCase()!=="accepted"){
+      dirs[n]=h;let c=0;
+      for await(const [m,f] of h.entries())if(f.kind==="file"&&IMG.test(m))c++;
+      counts[n]=c;
+    }
+  }
+  const names=Object.keys(dirs).sort();
+  if(!names.length){msg(direct?"This folder holds images directly. Choose its parent, the by_actual folder.":"No parameter folders found here.");return}
+  $("#bReload").disabled=false;
+  await loadReport();
+  refreshOpts(names);
+  msg("Opened "+root.name+": "+names.length+" parameter folders.");
+  await loadParam(names[0]);
+}
+
+async function loadReport(){
+  report={};
+  try{
+    const t=await(await(await root.getFileHandle("draft_report.csv")).getFile()).text();
+    const L=t.split(/\r?\n/),H=L.shift().split(",");
+    const ip=H.indexOf("ActualParameter"),ifl=H.indexOf("file"),ist=H.indexOf("status");
+    L.forEach(l=>{
+      if(!l)return;const c=l.split(",");
+      if(c[ist]==="missing_local")(report[safe(c[ip].replace(/^"|"$/g,""))]??=[]).push(c[ifl]);
+    });
+  }catch(_){}
+}
+
+function refreshOpts(names){
+  const sel=$("#param");names=names||[...sel.options].map(o=>o.value);
+  sel.textContent="";
+  names.forEach(n=>{const o=document.createElement("option");o.value=n;o.textContent=n+" ("+counts[n]+")";sel.appendChild(o)});
+  sel.value=curParam||names[0];
+}
+
+async function loadParam(n){
+  curParam=n;$("#param").value=n;
+  const imgs=[],jsons={};
+  for await(const [name,h] of dirs[n].entries()){
+    if(h.kind!=="file")continue;
+    if(IMG.test(name))imgs.push([name,h]);
+    else if(/\.json$/i.test(name))jsons[name.replace(/\.json$/i,"")]=[name,h];
+  }
+  imgs.sort(nat);
+  items=await Promise.all(imgs.map(async([name,h])=>{
+    const base=name.replace(/\.[^.]+$/,""),j=jsons[base];
+    let shapes=[],hasJson=false;
+    if(j){try{shapes=JSON.parse(await(await j[1].getFile()).text()).shapes||[];hasJson=true}catch(_){}}
+    return{name,imgH:h,jsonName:j?j[0]:base+".json",jsonH:j?j[1]:null,shapes,hasJson};
+  }));
+  const have=new Set(imgs.map(([nm])=>nm.replace(/\.[^.]+$/,"")));
+  for(const [base,[jn,jh]] of Object.entries(jsons)){
+    if(have.has(base))continue;
+    let shapes=[];
+    try{shapes=JSON.parse(await(await jh.getFile()).text()).shapes||[]}catch(_){}
+    items.push({name:jn,missing:true,why:"a .json exists here but its picture file is not in this folder",shapes,hasJson:true,jsonName:jn,jsonH:jh});
+  }
+  const known=new Set(items.map(x=>x.name.toLowerCase()));
+  (report[n]||[]).forEach(f=>{
+    if(!known.has(f.toLowerCase()))items.push({name:f,missing:true,why:"the draft report lists it, but it was not found in PictureMismatches",shapes:[],hasJson:false});
+  });
+  counts[n]=items.filter(x=>!x.missing).length;refreshOpts();
+  try{flags=new Set(JSON.parse(localStorage.getItem("flags:"+n)||"[]"))}catch(_){flags=new Set()}
+  $("#filter").value="all";apply(0);
+}
+
+function apply(keep){
+  const f=$("#filter").value;
+  view=items.filter(it=>f==="all"||(f==="present"&&!it.missing)||(f==="empty"&&!it.missing&&!it.shapes.length)||(f==="low"&&!it.missing&&(minConf(it)??1)<LOW)||(f==="multi"&&!it.missing&&it.shapes.length>1)||(f==="flag"&&flags.has(it.name))||(f==="missing"&&it.missing));
+  stats();renderList();
+  if(view.length)select(Math.min(keep||0,view.length-1));
+  else{cur=-1;cv.hidden=true;$("#empty").hidden=false;$("#empty").textContent=items.length?"No images match this filter.":"This folder has no images left.";$("#info").textContent="";$("#bAcc").disabled=true}
+}
+const stats=()=>$("#count").textContent=view.length+" of "+items.length+" shown, "+items.filter(x=>x.missing).length+" missing, "+flags.size+" flagged, "+nAcc+" accepted this session";
+
+function renderList(){
+  const L=$("#list");L.textContent="";
+  view.forEach((it,i)=>{
+    const r=document.createElement("div");r.className="row";r.tabIndex=0;r.setAttribute("role","option");
+    const n=it.shapes.length,mc=minConf(it);
+    r.innerHTML='<span class="flag"></span><span class="n"></span><span class="tag"></span>';
+    r.children[0].textContent=flags.has(it.name)?"!":"";
+    r.children[1].textContent=it.name;r.title=it.name;
+    const t=r.children[2];t.textContent=it.missing?"no picture":(it.hasJson?n+" poly":"no json")+(mc!=null&&mc<LOW?", low":"");
+    if(!n||it.missing)t.classList.add("bad");
+    r.onclick=()=>select(i);r.onkeydown=e=>{if(e.key==="Enter")select(i)};
+    L.appendChild(r);
+  });
+}
+
+async function select(i){
+  if(i<0||i>=view.length)return;
+  cur=i;const t=++tok;
+  [...$("#list").children].forEach((r,k)=>r.classList.toggle("sel",k===i));
+  $("#list").children[i].scrollIntoView({block:"nearest"});
+  $("#bFlag").classList.toggle("on",flags.has(view[i].name));
+  if(view[i].missing){
+    $("#bAcc").disabled=true;cv.hidden=true;$("#empty").hidden=false;
+    $("#empty").textContent="Picture missing: "+view[i].why+".";
+    const info=$("#info");info.textContent="";
+    const b=document.createElement("b");b.textContent=view[i].name;info.appendChild(b);
+    info.append("  ·  "+view[i].shapes.length+" polygon"+(view[i].shapes.length===1?"":"s")+" in its .json  ("+(i+1)+"/"+view.length+")");
+    return;
+  }
+  $("#bAcc").disabled=false;
+  const f=await view[i].imgH.getFile();
+  if(t!==tok)return;
+  if(url)URL.revokeObjectURL(url);
+  url=URL.createObjectURL(f);img=new Image();img.onload=draw;img.src=url;
+}
+
+function draw(){
+  const it=view[cur];if(!it)return;
+  $("#empty").hidden=true;cv.hidden=false;
+  const w=cv.width=img.naturalWidth,h=cv.height=img.naturalHeight;
+  ctx.drawImage(img,0,0);
+  const lw=Math.max(2,w/400),fs=Math.max(14,Math.round(w/55)),seen={};
+  if(showPoly)it.shapes.forEach(s=>{
+    const c=colorOf(s.label);seen[s.label]=c;
+    if(!s.points||s.points.length<2)return;
+    ctx.beginPath();s.points.forEach(([x,y],k)=>k?ctx.lineTo(x,y):ctx.moveTo(x,y));ctx.closePath();
+    ctx.globalAlpha=.22;ctx.fillStyle=c;ctx.fill();ctx.globalAlpha=1;
+    ctx.lineWidth=lw;ctx.strokeStyle=c;ctx.stroke();
+    if(showLbl){
+      const t=s.label+(confOf(s)!=null?" "+confOf(s).toFixed(2):"");
+      ctx.font="600 "+fs+"px Segoe UI,sans-serif";
+      const [x,y]=s.points[0],tw=ctx.measureText(t).width+10,ty=Math.max(fs+4,y);
+      ctx.fillStyle=c;ctx.fillRect(x,ty-fs-4,tw,fs+6);
+      ctx.fillStyle="#fff";ctx.fillText(t,x+5,ty-3);
+    }
+  });
+  const info=$("#info");info.textContent="";
+  const b=document.createElement("b");b.textContent=it.name;info.appendChild(b);
+  info.append("  "+w+"×"+h+"  ·  "+(it.hasJson?it.shapes.length+" polygon"+(it.shapes.length===1?"":"s"):"no .json found, draw this one by hand")+"  ("+(cur+1)+"/"+view.length+")");
+  info.appendChild(document.createElement("br"));
+  Object.entries(seen).forEach(([l,c])=>{const s=document.createElement("span");s.className="chip";s.style.background=c;s.textContent=l;info.appendChild(s)});
+}
+
+async function copyFile(srcH,dstDir,name){
+  const f=await srcH.getFile(),nh=await dstDir.getFileHandle(name,{create:true});
+  const w=await nh.createWritable();await w.write(f);await w.close();
+}
+
+async function accept(){
+  const it=view[cur];if(!it||!root||it.missing)return;
+  if(flags.has(it.name)&&!confirm("This image is flagged for fixing. Accept it anyway?"))return;
+  if(!it.shapes.length&&!confirm("This image has no polygons. Accept it as a negative example (no objects in it)?"))return;
+  try{
+    const acc=await(await root.getDirectoryHandle("accepted",{create:true})).getDirectoryHandle(curParam,{create:true});
+    await copyFile(it.imgH,acc,it.name);
+    if(it.jsonH)await copyFile(it.jsonH,acc,it.jsonName);
+    else{ // negative example: write an empty labelme file so the converter keeps it
+      const jh=await acc.getFileHandle(it.jsonName,{create:true}),w=await jh.createWritable();
+      await w.write(JSON.stringify({version:"5.5.0",flags:{},shapes:[],imagePath:it.name,imageData:null,imageHeight:img.naturalHeight,imageWidth:img.naturalWidth},null,2));await w.close();
+    }
+    await dirs[curParam].removeEntry(it.name);
+    if(it.jsonH)await dirs[curParam].removeEntry(it.jsonName);
+    undo.push({it,param:curParam,acc,hadJson:!!it.jsonH});
+    items=items.filter(x=>x!==it);flags.delete(it.name);saveFlags();
+    counts[curParam]=items.length;nAcc++;refreshOpts();$("#bUndo").disabled=false;
+    msg("Moved to accepted/"+curParam+": "+it.name);
+    apply(cur);
+  }catch(e){msg("Could not move the file: "+e.message)}
+}
+
+async function undoLast(){
+  const u=undo.pop();if(!u)return;
+  try{
+    await copyFile(await u.acc.getFileHandle(u.it.name),dirs[u.param],u.it.name);
+    if(u.hadJson)await copyFile(await u.acc.getFileHandle(u.it.jsonName),dirs[u.param],u.it.jsonName);
+    await u.acc.removeEntry(u.it.name);await u.acc.removeEntry(u.it.jsonName);
+    nAcc--;msg("Moved back to "+u.param+": "+u.it.name);
+    $("#bUndo").disabled=!undo.length;
+    await loadParam(u.param);
+  }catch(e){msg("Could not undo: "+e.message)}
+}
+
+function saveFlags(){try{localStorage.setItem("flags:"+curParam,JSON.stringify([...flags]))}catch(_){}}
+function toggleFlag(){
+  const it=view[cur];if(!it)return;
+  flags.has(it.name)?flags.delete(it.name):flags.add(it.name);saveFlags();
+  if($("#filter").value==="flag")apply(cur);else{renderList();stats();$("#list").children[cur].classList.add("sel");$("#bFlag").classList.toggle("on",flags.has(it.name))}
+}
+function tog(btn,k){if(k==="poly")showPoly=!showPoly;else showLbl=!showLbl;btn.classList.toggle("on",k==="poly"?showPoly:showLbl);if(cur>=0&&!view[cur].missing)draw()}
+
+$("#param").onchange=e=>loadParam(e.target.value);
+$("#filter").onchange=()=>apply(0);
+$("#bPoly").onclick=e=>tog(e.currentTarget,"poly");
+$("#bLbl").onclick=e=>tog(e.currentTarget,"lbl");
+$("#bFlag").onclick=toggleFlag;
+$("#bAcc").onclick=accept;
+$("#bUndo").onclick=undoLast;
+$("#bReload").onclick=()=>curParam&&loadParam(curParam);
+$("#bExp").onclick=()=>{
+  const rows=items.filter(it=>flags.has(it.name));
+  if(!rows.length){msg("No images are flagged in this folder yet.");return}
+  const csv="file,polygons,labels\n"+rows.map(it=>[it.name,it.shapes.length,[...new Set(it.shapes.map(s=>s.label))].join("|")].join(",")).join("\n");
+  const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([csv],{type:"text/csv"}));a.download=curParam+"_flagged.csv";a.click();
+};
+addEventListener("keydown",e=>{
+  if(e.target.tagName==="SELECT"||e.ctrlKey||e.metaKey)return;
+  const k=e.key.toLowerCase();
+  if(k==="arrowright"||k==="d"){e.preventDefault();select(cur+1)}
+  else if(k==="arrowleft"||k==="a"){e.preventDefault();select(cur-1)}
+  else if(k==="y")accept();
+  else if(k==="z")undoLast();
+  else if(k==="f")toggleFlag();
+  else if(k==="h")tog($("#bPoly"),"poly");
+  else if(k==="l")tog($("#bLbl"),"lbl");
+});
+addEventListener("resize",()=>{if(cur>=0&&!view[cur].missing)draw()});
+</script>
+</body>
+</html>

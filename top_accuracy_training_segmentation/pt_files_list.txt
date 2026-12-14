@@ -1,0 +1,35 @@
+﻿D:\top_accuracy_training_segmentation\runs\segment\all_parameter_new\weights\seg-best.pt
+D:\top_accuracy_training_segmentation\runs\segment\Bin\weights\best.pt
+D:\top_accuracy_training_segmentation\runs\segment\Bin\weights\last.pt
+D:\top_accuracy_training_segmentation\runs\segment\Bleaching Powder\weights\best.pt
+D:\top_accuracy_training_segmentation\runs\segment\Bleaching Powder\weights\last.pt
+D:\top_accuracy_training_segmentation\runs\segment\Broom\weights\best.pt
+D:\top_accuracy_training_segmentation\runs\segment\Broom\weights\last.pt
+D:\top_accuracy_training_segmentation\runs\segment\Door (Cleaning)1\weights\best.pt
+D:\top_accuracy_training_segmentation\runs\segment\Door (Cleaning)1\weights\last.pt
+D:\top_accuracy_training_segmentation\runs\segment\Drainage (Chamber)\weights\best.pt
+D:\top_accuracy_training_segmentation\runs\segment\Drainage (Chamber)\weights\last.pt
+D:\top_accuracy_training_segmentation\runs\segment\Duster\weights\best.pt
+D:\top_accuracy_training_segmentation\runs\segment\Duster\weights\last.pt
+D:\top_accuracy_training_segmentation\runs\segment\Entrance Gate\weights\best.pt
+D:\top_accuracy_training_segmentation\runs\segment\Entrance Gate\weights\last.pt
+D:\top_accuracy_training_segmentation\runs\segment\Fan\weights\best.pt
+D:\top_accuracy_training_segmentation\runs\segment\Fan\weights\last.pt
+D:\top_accuracy_training_segmentation\runs\segment\Light Fixture\weights\best.pt
+D:\top_accuracy_training_segmentation\runs\segment\Light Fixture\weights\last.pt
+D:\top_accuracy_training_segmentation\runs\segment\Mirror\weights\best.pt
+D:\top_accuracy_training_segmentation\runs\segment\Mirror\weights\last.pt
+D:\top_accuracy_training_segmentation\runs\segment\Power supply\weights\best.pt
+D:\top_accuracy_training_segmentation\runs\segment\Power supply\weights\last.pt
+D:\top_accuracy_training_segmentation\runs\segment\SwitchesAndBoard\weights\best.pt
+D:\top_accuracy_training_segmentation\runs\segment\SwitchesAndBoard\weights\last.pt
+D:\top_accuracy_training_segmentation\runs\segment\ToiletBrush\weights\best.pt
+D:\top_accuracy_training_segmentation\runs\segment\ToiletBrush\weights\last.pt
+D:\top_accuracy_training_segmentation\runs\segment\Wall (Tile Cleaning)\weights\best.pt
+D:\top_accuracy_training_segmentation\runs\segment\Wall (Tile Cleaning)\weights\last.pt
+D:\top_accuracy_training_segmentation\runs\segment\Wall Tile\weights\best.pt
+D:\top_accuracy_training_segmentation\runs\segment\Wall Tile\weights\last.pt
+D:\top_accuracy_training_segmentation\runs\segment\Wash Basin\weights\best.pt
+D:\top_accuracy_training_segmentation\runs\segment\Wash Basin\weights\last.pt
+D:\top_accuracy_training_segmentation\runs\segment\WC Cleanliness\weights\best.pt
+D:\top_accuracy_training_segmentation\runs\segment\WC Cleanliness\weights\last.pt
