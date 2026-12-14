@@ -1,0 +1,42 @@
+model_name_feb,best_accuracy_top1_feb
+all_categories_new,0.83864
+all_parameter_new,0.76018
+all_parameter_new_20_4,0.76018
+Attendance_model,1
+Attendance_split_model,1
+Bin_model,0.96522
+Bin_split_model,0.96522
+Bolting_model,0.66337
+Bolting_split_model,0.96612
+Cleaning Materials_model,1
+Door (Cleaning)_model,0.9629
+Door Condition_model,0.65296
+Door Lock_model,0.68807
+Drainage (Chamber)_model,0.48341
+Drainage (Pipe)_model,0.57065
+Drainage_model,0.99095
+Electric Panel_model,0.6375
+Electrical_model,0.96934
+Entrance Gate_model,0.47748
+Equipment_model,1
+Fan_model,0.61765
+Floor (Cleaning)_model,0.49091
+Floor Marble_Tiles_model,0.63111
+Floor Trap_model,0.75781
+Floor_model,0.52113
+Flush Tank_model,0.7533
+Infrastructure_model,0.99921
+Jet Spray_model,0.85437
+Light Fixture_model,0.66307
+Mirror_model,0.89855
+Pump & Moter_model,0.28571
+Soap Dispenser_model,0.88136
+structural_model,0.99689
+Switches and Board_model,0.62791
+Urinal Condition_model,0.48276
+Wall (Tile Cleaning)_model,0.6
+Wall Finish (Plaster_Other)_model,0.57868
+Wall Tiles_model,0.64238
+Water Tank Connection_model,0.65306
+WC Cleanliness_model,0.57983
+WC Condition_model,0.64231

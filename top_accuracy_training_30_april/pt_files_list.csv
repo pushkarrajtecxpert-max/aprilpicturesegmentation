@@ -1,0 +1,79 @@
+FullName,Length,LastWriteTime
+D:\top_accuracy_training_30_april\runs\classify\all_categories_new\weights\best.pt,8839005,08-04-2026 03:01
+D:\top_accuracy_training_30_april\runs\classify\all_categories_new\weights\last.pt,8839005,08-04-2026 03:01
+D:\top_accuracy_training_30_april\runs\classify\all_parameter_new\weights\best.pt,3055944,23-02-2026 18:27
+D:\top_accuracy_training_30_april\runs\classify\all_parameter_new\weights\last.pt,3055944,23-02-2026 18:27
+D:\top_accuracy_training_30_april\runs\classify\all_parameter_new_20_4\weights\best.pt,3055944,23-02-2026 18:27
+D:\top_accuracy_training_30_april\runs\classify\all_parameter_new_20_4\weights\last.pt,3055944,23-02-2026 18:27
+D:\top_accuracy_training_30_april\runs\classify\Attendance_model\weights\best.pt,10254728,20-03-2026 04:35
+D:\top_accuracy_training_30_april\runs\classify\Attendance_model\weights\last.pt,10254728,20-03-2026 04:35
+D:\top_accuracy_training_30_april\runs\classify\Bin_model\weights\best.pt,10263560,21-03-2026 06:54
+D:\top_accuracy_training_30_april\runs\classify\Bin_model\weights\last.pt,10263560,21-03-2026 06:54
+D:\top_accuracy_training_30_april\runs\classify\Bolting_model\weights\best.pt,10271496,21-03-2026 22:26
+D:\top_accuracy_training_30_april\runs\classify\Bolting_model\weights\last.pt,10271496,21-03-2026 22:26
+D:\top_accuracy_training_30_april\runs\classify\Cleaning Materials_model\weights\best.pt,10275976,02-04-2026 06:51
+D:\top_accuracy_training_30_april\runs\classify\Cleaning Materials_model\weights\last.pt,10275976,02-04-2026 06:51
+D:\top_accuracy_training_30_april\runs\classify\Door (Cleaning)_model\weights\best.pt,10268936,23-03-2026 05:36
+D:\top_accuracy_training_30_april\runs\classify\Door (Cleaning)_model\weights\last.pt,10268936,23-03-2026 05:36
+D:\top_accuracy_training_30_april\runs\classify\Door Condition_model\weights\best.pt,30702941,23-03-2026 11:59
+D:\top_accuracy_training_30_april\runs\classify\Door Condition_model\weights\last.pt,30702941,23-03-2026 11:59
+D:\top_accuracy_training_30_april\runs\classify\Door Lock_model\weights\best.pt,10268232,23-03-2026 01:39
+D:\top_accuracy_training_30_april\runs\classify\Door Lock_model\weights\last.pt,10268232,23-03-2026 01:39
+D:\top_accuracy_training_30_april\runs\classify\Drainage (Chamber)_model\weights\best.pt,10270856,23-03-2026 06:30
+D:\top_accuracy_training_30_april\runs\classify\Drainage (Chamber)_model\weights\last.pt,10270856,23-03-2026 06:30
+D:\top_accuracy_training_30_april\runs\classify\Drainage (Pipe)_model\weights\best.pt,30703645,23-03-2026 12:21
+D:\top_accuracy_training_30_april\runs\classify\Drainage (Pipe)_model\weights\last.pt,30703645,23-03-2026 12:21
+D:\top_accuracy_training_30_april\runs\classify\Drainage_model\weights\best.pt,10265544,03-04-2026 07:59
+D:\top_accuracy_training_30_april\runs\classify\Drainage_model\weights\last.pt,10265544,03-04-2026 07:59
+D:\top_accuracy_training_30_april\runs\classify\Electric Panel_model\weights\best.pt,10268232,24-03-2026 08:04
+D:\top_accuracy_training_30_april\runs\classify\Electric Panel_model\weights\last.pt,10268232,24-03-2026 08:04
+D:\top_accuracy_training_30_april\runs\classify\Electrical_model\weights\best.pt,10268232,04-04-2026 10:02
+D:\top_accuracy_training_30_april\runs\classify\Electrical_model\weights\last.pt,10268232,04-04-2026 10:02
+D:\top_accuracy_training_30_april\runs\classify\Entrance Gate_model\weights\best.pt,10270856,25-03-2026 01:20
+D:\top_accuracy_training_30_april\runs\classify\Entrance Gate_model\weights\last.pt,10270856,25-03-2026 01:20
+D:\top_accuracy_training_30_april\runs\classify\Equipment_model\weights\best.pt,10262728,04-04-2026 10:14
+D:\top_accuracy_training_30_april\runs\classify\Equipment_model\weights\last.pt,10262728,04-04-2026 10:14
+D:\top_accuracy_training_30_april\runs\classify\Fan_model\weights\best.pt,10270536,25-03-2026 02:05
+D:\top_accuracy_training_30_april\runs\classify\Fan_model\weights\last.pt,10270536,25-03-2026 02:05
+D:\top_accuracy_training_30_april\runs\classify\Floor (Cleaning)_model\weights\best.pt,10267848,25-03-2026 06:18
+D:\top_accuracy_training_30_april\runs\classify\Floor (Cleaning)_model\weights\last.pt,10267848,25-03-2026 06:18
+D:\top_accuracy_training_30_april\runs\classify\Floor Marble_Tiles_model\weights\best.pt,10265608,26-03-2026 03:15
+D:\top_accuracy_training_30_april\runs\classify\Floor Marble_Tiles_model\weights\last.pt,10265608,26-03-2026 03:15
+D:\top_accuracy_training_30_april\runs\classify\Floor Trap_model\weights\best.pt,10270856,26-03-2026 04:34
+D:\top_accuracy_training_30_april\runs\classify\Floor Trap_model\weights\last.pt,10270856,26-03-2026 04:34
+D:\top_accuracy_training_30_april\runs\classify\Floor_model\weights\best.pt,10267912,25-03-2026 02:44
+D:\top_accuracy_training_30_april\runs\classify\Floor_model\weights\last.pt,10267912,25-03-2026 02:44
+D:\top_accuracy_training_30_april\runs\classify\Flush Tank_model\weights\best.pt,10273416,26-03-2026 06:41
+D:\top_accuracy_training_30_april\runs\classify\Flush Tank_model\weights\last.pt,10273416,26-03-2026 06:41
+D:\top_accuracy_training_30_april\runs\classify\Infrastructure_model\weights\best.pt,10262984,06-04-2026 19:47
+D:\top_accuracy_training_30_april\runs\classify\Infrastructure_model\weights\last.pt,10262984,06-04-2026 19:47
+D:\top_accuracy_training_30_april\runs\classify\Jet Spray_model\weights\best.pt,10268104,26-03-2026 07:41
+D:\top_accuracy_training_30_april\runs\classify\Jet Spray_model\weights\last.pt,10268104,26-03-2026 07:41
+D:\top_accuracy_training_30_april\runs\classify\Light Fixture_model\weights\best.pt,10273416,30-03-2026 21:55
+D:\top_accuracy_training_30_april\runs\classify\Light Fixture_model\weights\last.pt,10273416,30-03-2026 21:55
+D:\top_accuracy_training_30_april\runs\classify\Mirror_model\weights\best.pt,10264968,30-03-2026 22:17
+D:\top_accuracy_training_30_april\runs\classify\Mirror_model\weights\last.pt,10264968,30-03-2026 22:17
+D:\top_accuracy_training_30_april\runs\classify\Plumbing_model\weights\best.pt,10265544,08-04-2026 21:33
+D:\top_accuracy_training_30_april\runs\classify\Plumbing_model\weights\last.pt,10265544,08-04-2026 21:33
+D:\top_accuracy_training_30_april\runs\classify\Pump & Moter_model\weights\best.pt,10265416,30-03-2026 22:19
+D:\top_accuracy_training_30_april\runs\classify\Pump & Moter_model\weights\last.pt,10265416,30-03-2026 22:19
+D:\top_accuracy_training_30_april\runs\classify\Soap Dispenser_model\weights\best.pt,10265352,30-03-2026 22:44
+D:\top_accuracy_training_30_april\runs\classify\Soap Dispenser_model\weights\last.pt,10265352,30-03-2026 22:44
+D:\top_accuracy_training_30_april\runs\classify\Structural_model\weights\best.pt,10260360,11-04-2026 10:21
+D:\top_accuracy_training_30_april\runs\classify\Structural_model\weights\last.pt,10260360,11-04-2026 10:21
+D:\top_accuracy_training_30_april\runs\classify\Switches and Board_model\weights\best.pt,10270728,30-03-2026 23:03
+D:\top_accuracy_training_30_april\runs\classify\Switches and Board_model\weights\last.pt,10270728,30-03-2026 23:03
+D:\top_accuracy_training_30_april\runs\classify\Urinal Condition_model\weights\best.pt,10270792,30-03-2026 23:16
+D:\top_accuracy_training_30_april\runs\classify\Urinal Condition_model\weights\last.pt,10270792,30-03-2026 23:16
+D:\top_accuracy_training_30_april\runs\classify\Wall (Tile Cleaning)_model\weights\best.pt,10270920,31-03-2026 02:26
+D:\top_accuracy_training_30_april\runs\classify\Wall (Tile Cleaning)_model\weights\last.pt,10270920,31-03-2026 02:26
+D:\top_accuracy_training_30_april\runs\classify\Wall Finish (Plaster_Other)_model\weights\best.pt,10270856,31-03-2026 04:05
+D:\top_accuracy_training_30_april\runs\classify\Wall Finish (Plaster_Other)_model\weights\last.pt,10270856,31-03-2026 04:05
+D:\top_accuracy_training_30_april\runs\classify\Wall Tiles_model\weights\best.pt,10270472,31-03-2026 05:00
+D:\top_accuracy_training_30_april\runs\classify\Wall Tiles_model\weights\last.pt,10270472,31-03-2026 05:00
+D:\top_accuracy_training_30_april\runs\classify\Water Tank Connection_model\weights\best.pt,10268296,31-03-2026 05:24
+D:\top_accuracy_training_30_april\runs\classify\Water Tank Connection_model\weights\last.pt,10268296,31-03-2026 05:24
+D:\top_accuracy_training_30_april\runs\classify\WC Cleanliness_model\weights\best.pt,10270856,31-03-2026 07:48
+D:\top_accuracy_training_30_april\runs\classify\WC Cleanliness_model\weights\last.pt,10270856,31-03-2026 07:48
+D:\top_accuracy_training_30_april\runs\classify\WC Condition_model\weights\best.pt,10270856,31-03-2026 14:17
+D:\top_accuracy_training_30_april\runs\classify\WC Condition_model\weights\last.pt,10270856,31-03-2026 14:17
