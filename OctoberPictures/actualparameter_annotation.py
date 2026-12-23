@@ -3,14 +3,14 @@ import cv2, numpy as np, pandas as pd
 from ultralytics import YOLO
 
 # ---------- paths (edit these) ----------
-CSV  = r"C:\path\to\AIVerification_Mismatches_20261026_1.csv"
-SRC  = r"E:\AI\OctoberPictures\PictureMismatches"
-OUT  = r"E:\AI\OctoberPictures\ToAnnotate\by_actual"
-RUNS = r"D:\top_accuracy_training_segmentation\runs\segment"
+CSV  = r"D:\SeptemberPictures\dataset_export (1)_csv.csv"
+SRC  = r"D:\SeptemberPictures\sorted_by_parameter_rating_domain"
+OUT  = r"D:\SeptemberPictures\sorted_by_parameter_rating_domain\DATASETToAnnotate\by_actual"
+RUNS = r"D:\aprilpicturesegmentation\top_accuracy_training_segmentation\runs\segment"
 COMBINED = os.path.join(RUNS, "all_parameter_new", "weights", "seg-best.pt")
 
 CONF = 0.15
-DRY_RUN = True                 # True = report only, writes nothing
+DRY_RUN = False                # False = write LabelMe images and JSON files
 FALLBACK_TO_COMBINED = True    # if specialist finds nothing, try the combined model
 
 def norm(s): return re.sub(r"[^a-z0-9]", "", s.lower())
@@ -68,72 +68,79 @@ def predict(model, img, allowed):
                            "description": f"conf {float(s):.2f}"})
     return shapes, r.orig_shape, unmapped
 
-# local file index (handles subfolders)
-local = {}
-for root, _, files in os.walk(SRC):
-    for f in files: local[f.lower()] = os.path.join(root, f)
-
-df = pd.read_csv(CSV)
-df["file"] = df.ImageUrl.str.rsplit("/", n=1).str[-1]
+# Annotate every image under SRC, grouping by its immediate parameter folder.
+# Expected layout: SRC/domain/parameter/rating/image.jpg. Images in other
+# layouts are grouped by their parent folder.
 rows, warnings = [], set()
 os.makedirs(OUT, exist_ok=True)
 if not DRY_RUN:
     open(os.path.join(OUT, "classes.txt"), "w").write(
         "\n".join(combined.names[i] for i in sorted(combined.names)))
 
-for param, grp in df.groupby("ActualParameter"):
-    if param not in TARGETS:
-        print(f"[skip] no mapping for '{param}' ({len(grp)} rows)"); continue
-    run, allowed = TARGETS[param]
+groups = {}
+for root, dirs, files in os.walk(SRC):
+    dirs[:] = [d for d in dirs
+               if d != "DATASETToAnnotate"
+               and os.path.abspath(os.path.join(root, d)) != os.path.abspath(OUT)]
+    rel = os.path.relpath(root, SRC)
+    parts = [] if rel == "." else rel.split(os.sep)
+    if len(parts) >= 2 and parts[0] != "DATASETToAnnotate":
+        param = parts[1]
+    elif parts:
+        param = parts[-1]
+    else:
+        param = os.path.basename(SRC)
+    for name in files:
+        if name.lower().endswith((".jpg", ".jpeg", ".png")):
+            groups.setdefault(param, []).append(os.path.join(root, name))
+
+for param, paths in sorted(groups.items()):
+    run, allowed = TARGETS.get(param, (None, None))
     spec = load(os.path.join(RUNS, run, "weights", "best.pt")) if run else None
     if run and spec is None:
         print(f"[warn] no weights for '{run}', using combined for '{param}'")
     primary = spec or combined
-    print(f"\n== {param}  ({len(grp)} rows)  model={run or 'combined'}  "
+    print(f"\n== {param}  ({len(paths)} images)  model={run or 'combined'}  "
           f"classes={list(primary.names.values())}")
     safe = re.sub(r'[\\/:*?"<>|&]', "-", param).replace(" ", "_")
     dst = os.path.join(OUT, safe)
     n_local = n_draft = 0
-    for r_ in grp.itertuples():
-        path = local.get(r_.file.lower())
+    for path in paths:
+        filename = os.path.basename(path)
         status, nshapes = "ok", 0
-        if not r_.file.lower().endswith((".jpg", ".jpeg", ".png")):
-            status = "not_image"
-        elif path is None:
-            status = "missing_local"
+        n_local += 1
+        js = os.path.join(dst, os.path.splitext(filename)[0] + ".json")
+        if os.path.exists(js):
+            status = "already_has_json"
         else:
-            n_local += 1
-            js = os.path.join(dst, os.path.splitext(r_.file)[0] + ".json")
-            if os.path.exists(js):
-                status = "already_has_json"
-            else:
-                try:
-                    shapes, shp, unm = predict(primary, path, allowed)
-                    if not shapes and FALLBACK_TO_COMBINED and allowed and primary is not combined:
-                        shapes, shp, unm2 = predict(combined, path, allowed)
-                        unm |= unm2
-                    warnings |= unm
-                    if shapes:
-                        n_draft += 1; nshapes = len(shapes); status = "drafted"
-                        if not DRY_RUN:
-                            os.makedirs(dst, exist_ok=True)
-                            shutil.copy2(path, os.path.join(dst, r_.file))
-                            json.dump({"version": "5.5.0", "flags": {}, "shapes": shapes,
-                                       "imagePath": r_.file, "imageData": None,
-                                       "imageHeight": shp[0], "imageWidth": shp[1]},
-                                      open(js, "w"), indent=2)
-                    else:
-                        status = "no_draft"
-                        if not DRY_RUN:                 # still copy: draw these by hand
-                            os.makedirs(dst, exist_ok=True)
-                            shutil.copy2(path, os.path.join(dst, r_.file))
-                except Exception as e:
-                    status = f"error: {e}"
-        rows.append({"RecordId": r_.RecordId, "ActualParameter": param,
-                     "file": r_.file, "status": status, "shapes": nshapes})
-    print(f"   local {n_local}/{len(grp)}   drafted {n_draft}/{n_local}")
+            try:
+                shapes, shp, unm = predict(primary, path, allowed)
+                if not shapes and FALLBACK_TO_COMBINED and allowed and primary is not combined:
+                    shapes, shp, unm2 = predict(combined, path, allowed)
+                    unm |= unm2
+                warnings |= unm
+                if shapes:
+                    n_draft += 1; nshapes = len(shapes); status = "drafted"
+                else:
+                    status = "no_draft"
+                if not DRY_RUN:
+                    os.makedirs(dst, exist_ok=True)
+                    shutil.copy2(path, os.path.join(dst, filename))
+                    json.dump({"version": "5.5.0", "flags": {}, "shapes": shapes,
+                               "imagePath": filename, "imageData": None,
+                               "imageHeight": shp[0], "imageWidth": shp[1]},
+                              open(js, "w"), indent=2)
+            except Exception as e:
+                status = f"error: {e}"
+        rows.append({"ActualParameter": param, "file": filename,
+                     "source": path, "status": status, "shapes": nshapes})
+    print(f"   images {n_local}   drafted {n_draft}/{n_local}")
 
 pd.DataFrame(rows).to_csv(os.path.join(OUT, "draft_report.csv"), index=False)
 if warnings:
     print("\n[warn] specialist labels NOT in combined model classes:", sorted(warnings))
-print("\n", pd.DataFrame(rows).groupby(["ActualParameter", "status"]).size().unstack(fill_value=0))
+if rows:
+    print("\n", pd.DataFrame(rows).groupby(["ActualParameter", "status"]).size().unstack(fill_value=0))
+
+
+
