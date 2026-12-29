@@ -1,0 +1,40 @@
+Count of correctpredictions,Column Labels,,
+Row Labels,FALSE,TRUE,Grand Total
+Bin,396,523,919
+Bolting,958,1471,2429
+Door (Cleaning),621,1272,1893
+Door Condition,4526,1533,6059
+Door Lock,699,1075,1774
+Drainage (Chamber),734,433,1167
+Drainage (Pipe),515,270,785
+Drainage (Slope),373,124,497
+Electric Panel,317,242,559
+Entrance Gate,536,382,918
+Fan,140,150,290
+Floor,47,8,55
+Floor (Cleaning),1448,1057,2505
+Floor Marble_Tiles,2368,,2368
+Floor Trap,2553,477,3030
+Flush Tank,2160,944,3104
+Hand Dryer,575,204,779
+Jet Spray,2264,378,2642
+Light Fixture,3902,1553,5455
+Lightning_Current,2730,,2730
+Mirror,497,179,676
+Pump & Moter,257,142,399
+Septic Tank _ Sever Line,376,,376
+Soap Dispenser,345,104,449
+Switches and Board,222,196,418
+Tap Condition,2635,1594,4229
+Toilet rolls,2265,494,2759
+Urinal Condition,399,112,511
+Ventilation System Functionality,592,277,869
+Wall (Tile Cleaning),809,583,1392
+Wall Finish (Plaster_Other),2106,,2106
+Wall Tiles,1534,669,2203
+Wash Basin Condition,788,406,1194
+Water Supply Condition,552,553,1105
+Water Tank Connection,280,232,512
+WC Cleanliness,2057,695,2752
+WC Condition,2945,709,3654
+Grand Total,46521,19041,65562

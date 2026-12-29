@@ -1,0 +1,310 @@
+Image,Predicted_Parameter,Parameter_Confidence,Predicted_Rating,Rating_Confidence,Ranking_Score
+0bb62e4b-47fc-4e83-9a3f-05b9e77fb715.jpg,Door (Cleaning),0.805,Stained,1,1
+0aedaf9f-613a-4a1d-b368-123c99f8b236.jpg,Drainage (Pipe),0.372,Missing,1,1
+0b5e2bb0-5abd-4713-b0b5-49e21ab7239a.jpg,Soap Dispenser,0.222,Missing,1,1
+0af108f0-8338-41e9-97b0-aaf9b31d21b6.jpg,Bolting,0.942,Functional,1,1
+0b04b312-ced7-4b0c-a112-3969182d8ed3.jpg,Drainage (Chamber),0.655,need repair,1,1
+0b2f0cec-9546-4015-8522-1fef6451732e.jpg,Floor Trap,0.609,Good,0.998,0.998
+0b178eb8-9256-4269-8ecc-20513163d7ee.jpg,WC Cleanliness,0.462,Clean,0.996,0.996
+0bedf4d5-ee70-479d-b351-586e89d4c25b.jpg,Mirror,0.496,Missing,0.995,0.995
+0ac23057-697d-476f-99fc-7d5e84d388d8.jpg,WC Condition,0.989,Damages,0.993,0.993
+0add98c7-145c-4ae6-85d6-4a0e547ced9b.jpg,Jet Spray,0.514,unknown,0.993,0.993
+0f9229ce-1c22-4e59-af02-80fb13db0e93.jpg,Switches and Board,0.625,Stable,0.99,0.99
+0aede360-3954-41da-8260-95a4dfdf7557.jpg,Door Lock,0.898,Not Okay,0.971,0.971
+0b16d70e-8cf5-4203-b6a0-59de0f98d477.jpg,Flush Tank,0.315,Missing,0.942,0.942
+0ae2d31d-e278-495b-9eb3-e0497c0774a3.jpg,Wall Finish (Plaster_Other),0.824,Stable,0.881,0.881
+0c0ce33f-114f-496e-b89e-470ee3cb780a.jpg,Urinal Condition,0.721,Missing,0.774,0.774
+0aeea55f-b6bb-4c16-a453-e01fd7ca686c.jpg,Wall (Tile Cleaning),0.354,Dirty,0.719,0.719
+0ce0ec38-527e-45e0-8d0b-39fc5566cabb.jpg,Water Tank Connection,0.991,Stable,0.676,0.676
+0acd925d-82fe-4670-82a5-7b4831babccf.jpg,Floor (Cleaning),0.461,Functional,0.647,0.647
+0d8af4dd-6f0f-4c6e-9e69-46501afee6ce.jpg,Floor,0.512,Clean,0.637,0.637
+0b4b0e2c-b524-4fdd-a257-85a8e6503e0d.jpg,Wall Tiles,0.517,Good,0.607,0.607
+0b0df7c0-f589-4e4e-9492-b240c840ad0d.jpg,Floor Marble_Tiles,0.781,Stable,0.558,0.558
+0b033d22-d38d-4b0e-a2f3-6382282d3bb2.jpg,Bin,0.252,Present,0.474,0.474
+0b09da29-4446-4a1b-b8f9-8af3a091fca1.jpg,Electric Panel,0.361,Stable,0.428,0.428
+0b0a16e9-4f72-4d7c-9974-aa53e51ce5cf.jpg,Door Condition,0.221,Missing,0.424,0.424
+0af7fa77-0130-426e-ac38-5ee156c361d0.jpg,Light Fixture,0.778,Missing,0.394,0.394
+0dbe99b9-9e37-4372-8071-f9ec03e4b452.jpg,Entrance Gate,0.993,Stable,0.388,0.388
+0faa9eae-6f56-4169-b74f-4c7175b1283c.jpg,Fan,0.402,Damaged,0.382,0.382
+0dfdb8c4-bfc0-4fac-ba2f-6e0fc624fcd0.jpg,Pump & Moter,0.981,Stable,0.377,0.377
+0f88d3a9-bed9-43f8-be40-b2147b6e201e.jpg,Door Condition,0.888,N/A,0,0
+0b1a71af-44f2-4b3e-820b-a580ee0a5a12.jpg,Bin,0.848,N/A,0,0
+0b1c068d-cd64-4ea4-9b7a-8e6593e174f9.jpg,Toilet rolls,0.303,N/A,0,0
+0b21cdf2-22fd-46ee-b515-1cb8c7916fdb.jpg,Floor Marble_Tiles,0.767,N/A,0,0
+0b23f454-1a15-4204-8a3a-22361db49fbf.jpg,Floor Marble_Tiles,0.879,N/A,0,0
+0b248492-451f-4c29-a4a4-774f72516eae.jpg,Door Lock,0.939,N/A,0,0
+0b286301-d1a8-4c04-87cb-16d6b714eeda.jpg,Bolting,0.994,N/A,0,0
+0b301d80-5633-492f-9bd0-bd9195c5f560.jpg,Door Lock,0.982,N/A,0,0
+0b3102b1-9954-4e9e-9039-ae054dde6cc4.jpg,Hand Dryer,0.776,N/A,0,0
+0b3193a9-9f73-49cd-b530-2edb3b9b615d.jpg,Jet Spray,0.635,N/A,0,0
+0b358cfd-d133-48ce-8248-d80b619e5517.jpg,Drainage (Chamber),0.299,N/A,0,0
+0b3a0c1f-d4ce-4246-a2c7-db492cb60776.jpg,WC Cleanliness,0.51,N/A,0,0
+0b3c54d4-4a34-40a1-aead-3c99c5049237.jpg,Wall (Tile Cleaning),0.363,N/A,0,0
+0b40348d-5c6a-44b9-951d-3f9f9927585a.jpg,Bin,0.801,N/A,0,0
+0b419ce7-7aae-4e6b-93fb-62ec73c0c6b3.jpg,Floor Trap,0.418,N/A,0,0
+0b44a79e-6652-4682-8cb0-4060ec87cde0.jpg,Toilet rolls,0.446,N/A,0,0
+0b4e80ed-c95a-4da6-ab4c-9c70ceaad476.jpg,Wall Finish (Plaster_Other),0.477,N/A,0,0
+0b56b5e4-6954-4c51-aeb7-062322984fda.jpg,WC Cleanliness,0.522,N/A,0,0
+0b5800e5-eca7-4b99-a95a-2804d9b4332d.jpg,Light Fixture,0.99,N/A,0,0
+0b599f5c-159a-41e1-8a8c-096f0a07d091.jpg,WC Condition,0.838,N/A,0,0
+0b676b7b-1ef8-40ec-96bc-7cb4a072183b.jpg,Bin,1,N/A,0,0
+0b699012-0ae5-48f7-8fe3-37360a3dc007.jpg,Floor Marble_Tiles,0.185,N/A,0,0
+0b6a650d-8711-4192-8b1e-3ad23581d710.jpg,WC Cleanliness,0.76,N/A,0,0
+0b6fcd07-4fb6-49f2-a0c8-cf69417d501d.jpg,Wall Tiles,0.541,N/A,0,0
+0b73661c-5720-454d-a0d7-0809ebcf0efc.jpg,Light Fixture,0.998,N/A,0,0
+0b7ebcf0-7380-4b22-9cda-fcd04a6ca6c8.jpg,Wall Tiles,0.293,N/A,0,0
+0b7f93ee-6450-47bd-b226-51c3c12594b4.jpg,Door Condition,0.387,N/A,0,0
+0b851638-cc9d-4cdb-94f8-a28caabbe3ac.jpg,WC Condition,0.287,N/A,0,0
+0b863080-a86c-421a-abae-8898fd498a13.jpg,Lightning_Current,0.98,N/A,0,0
+0b87cb92-ae5c-49bc-9e32-a8dc6811a451.jpg,Wall Finish (Plaster_Other),0.604,N/A,0,0
+0b93ea53-1f21-421e-9a5c-1c16133f458e.jpg,Floor Trap,0.412,N/A,0,0
+0b9d498e-487a-4703-a65e-690a3176b85c.jpg,Flush Tank,0.517,N/A,0,0
+0ba58087-2f7e-4d25-b990-47ad13974bad.jpg,WC Condition,0.625,N/A,0,0
+0bb5c3b6-d469-44f6-b47a-b117dbff7621.jpg,Wall (Tile Cleaning),0.346,N/A,0,0
+0bc19477-3dcf-418c-834d-591d0e2ef9be.jpg,Door Condition,0.758,N/A,0,0
+0bc2f562-914a-44a3-9d06-d6cbc25c44a2.jpg,Bin,0.736,N/A,0,0
+0bc3562d-57b8-4fa8-aca1-2ae7930174c6.jpg,WC Condition,0.921,N/A,0,0
+0bc538e3-24aa-4ab4-96f5-e623785e9366.jpg,Tap Condition,0.842,N/A,0,0
+0bc65575-dc12-4308-88a7-e622f8b7a1b8.jpg,WC Condition,0.215,N/A,0,0
+0bc82679-42ab-4355-885b-9c8a64084595.jpg,Drainage (Slope),0.587,N/A,0,0
+0bcf82bf-69c5-4b7b-8e93-4621d2c1753a.jpg,Wall Tiles,0.872,N/A,0,0
+0bd1f3c4-9873-4ecd-a911-2d7a65f255df.jpg,Ventilation System Functionality,0.518,N/A,0,0
+0bd38f19-1400-4717-a01e-14ec205e3d87.jpg,Door Condition,0.845,N/A,0,0
+0bd3d100-8a45-472e-a432-2b733689a3c7.jpg,Lightning_Current,0.808,N/A,0,0
+0bdc543b-e2d6-49a5-9664-bdd5159e275d.jpg,Flush Tank,0.416,N/A,0,0
+0bdffee6-619c-418a-9bb5-7645dac16f40.jpg,Floor Marble_Tiles,0.611,N/A,0,0
+0be2d4d9-5ce1-4baf-b4d7-0e8913a8a55d.jpg,Bolting,0.365,N/A,0,0
+0beae8bc-a5ed-47a0-aefa-5881d16625f0.jpg,Door Condition,0.682,N/A,0,0
+0bf454b1-54d5-486a-86d0-15df25f5c265.jpg,Bin,0.941,N/A,0,0
+0bf51685-d72c-4682-9205-19598a39eacb.jpg,Floor (Cleaning),0.646,N/A,0,0
+0bf5f541-73b2-4be1-b036-61a29b61d00d.jpg,WC Condition,0.329,N/A,0,0
+0bfa9cf9-62c8-4dd6-a4ff-4359d238b95b.jpg,Floor (Cleaning),0.864,N/A,0,0
+0bfaa2f3-761b-4fe2-b173-a7b889049045.jpg,Soap Dispenser,0.318,N/A,0,0
+0bfc8d3e-cf51-4a64-8b64-d71509bbc4c8.jpg,Soap Dispenser,0.735,N/A,0,0
+0c0f0b7b-f060-49d7-952b-63c23024ea53.jpg,Floor Marble_Tiles,0.576,N/A,0,0
+0c184788-fcdd-405a-b930-25d2ae81e3a0.jpg,WC Condition,0.444,N/A,0,0
+0c213b8d-b903-43aa-ad35-fdad5a916550.jpg,Flush Tank,0.502,N/A,0,0
+0c21682f-a799-4f75-88bc-c4986ea5b879.jpg,WC Cleanliness,0.398,N/A,0,0
+0c27e4a7-23d9-4618-a58e-26f521b9ec33.jpg,Floor Trap,0.331,N/A,0,0
+0c2a5e1e-b330-4e07-b6b3-bc309ea911a8.jpg,Flush Tank,0.354,N/A,0,0
+0c2f7111-f3e2-4603-af6d-a99c53aecaae.jpg,Bolting,0.557,N/A,0,0
+0c3098ef-4029-4af2-ab39-9c4f53a82ac8.jpg,Bin,0.97,N/A,0,0
+0c38c3be-98e3-41cc-8437-b6a2997f905f.jpg,Floor (Cleaning),0.622,N/A,0,0
+0c45980d-4fc0-493b-8d60-c00f06c138bf.jpg,Door Condition,0.546,N/A,0,0
+0c47acb8-27b3-4d6a-93e7-7d8b6f6a8270.jpg,Drainage (Chamber),0.677,N/A,0,0
+0c496ca5-c1cd-4271-9645-f6c9367e0065.jpg,Door (Cleaning),0.723,N/A,0,0
+0c528fae-71dd-4208-ad57-722d45c233d2.jpg,WC Condition,0.495,N/A,0,0
+0c573c2b-ca4b-422a-b963-1deed67829ab.jpg,Hand Dryer,0.322,N/A,0,0
+0c64c475-01c9-41bb-8a94-f407151da604.jpg,Toilet rolls,0.371,N/A,0,0
+0c65d3c5-9c3b-4958-ae87-6c65fb41745b.jpg,Wall Tiles,0.4,N/A,0,0
+0c698f73-0b91-4d16-8e46-f5b3e5bbc798.jpg,Door Condition,0.578,N/A,0,0
+0c6a7762-fb10-4293-8af2-e1bdb1d3afb9.jpg,Tap Condition,0.642,N/A,0,0
+0c6b90ed-e87d-4c96-b930-601a2d8cf661.jpg,Drainage (Pipe),0.362,N/A,0,0
+0c6ca0b6-bd1c-4082-9d24-460ff83f3e9c.jpg,Urinal Condition,0.725,N/A,0,0
+0c70c672-a530-4e32-85db-b26f4304e270.jpg,Door Lock,0.944,N/A,0,0
+0c7372dd-56ba-4417-98bd-5d7d3b4c0ef4.jpg,Floor Trap,0.157,N/A,0,0
+0c753290-6004-449a-852f-bf54299189fe.jpg,Wall Tiles,0.772,N/A,0,0
+0c75bd45-2ae5-4a12-88de-32ec9ae95667.jpg,Ventilation System Functionality,0.238,N/A,0,0
+0c7995b6-fac9-450e-a594-9ae4b0ffe3b9.jpg,Drainage (Chamber),0.421,N/A,0,0
+0c7be973-5641-4cbb-a3a7-c0485cb9294c.jpg,Wall Finish (Plaster_Other),0.694,N/A,0,0
+0c83e173-7adf-496b-8feb-628401ff59ae.jpg,Toilet rolls,0.76,N/A,0,0
+0c8cdf2c-5ec3-445f-84a5-3ad8c6888bca.jpg,Floor Marble_Tiles,0.588,N/A,0,0
+0c98491f-f2d6-4485-8207-a45cc4428d72.jpg,Jet Spray,0.428,N/A,0,0
+0c98dad6-5ff4-4a17-94fa-c592dc81ef9b.jpg,Door Condition,0.869,N/A,0,0
+0c9c1e57-148b-43f3-af43-f966eca9a80f.jpg,Toilet rolls,0.407,N/A,0,0
+0ca46e86-5841-4931-8cce-2f337040956c.jpg,Floor Trap,0.688,N/A,0,0
+0cb3bf16-2774-44ac-bee7-4b822eecf65a.jpg,Soap Dispenser,0.675,N/A,0,0
+0cb928a5-c76f-4bda-a36c-0a83df5327ba.jpg,Lightning_Current,0.985,N/A,0,0
+0cbaad34-9243-465e-97f9-2f60af994e68.jpg,Flush Tank,0.283,N/A,0,0
+0cbb260f-0eeb-4709-9508-0fc791f7cd11.jpg,Ventilation System Functionality,0.982,N/A,0,0
+0cbca075-6c5c-48e7-83be-72cee925fca0.jpg,WC Cleanliness,0.612,N/A,0,0
+0cbd6b73-4c43-4108-a83f-b483444efc4b.jpg,Door Lock,0.825,N/A,0,0
+0cca7319-f36c-4031-9689-5d952c78ab79.jpg,Lightning_Current,0.911,N/A,0,0
+0cd0068b-db66-486d-bf65-704685507da2.jpg,Drainage (Chamber),0.727,N/A,0,0
+0cd00f2e-6a95-471e-ba4a-3c723042ed5b.jpg,Door Condition,0.637,N/A,0,0
+0cd9560d-c373-4a03-b0cc-7a9bf090178a.jpg,Toilet rolls,0.275,N/A,0,0
+0cdd4d0e-2265-48bf-9039-4edd8c7eb8af.jpg,Ventilation System Functionality,0.424,N/A,0,0
+0cded8cf-3d4d-4ad1-86a1-bc4e89bb5801.jpg,Water Supply Condition,0.183,N/A,0,0
+0cdf2974-edac-4786-8617-6d7087e6713c.jpg,Bolting,0.966,N/A,0,0
+0ce76551-d57c-4a22-95df-d7ace8faf416.jpg,Wash Basin Condition,0.462,N/A,0,0
+0ce829e1-abd7-4bb1-8ee8-97c1d6c97c8f.jpg,Door (Cleaning),0.644,N/A,0,0
+0cf9b9a4-2d68-47ec-81d5-653ab3bddc81.jpg,Light Fixture,0.896,N/A,0,0
+0cfad1cb-e028-40e4-8a35-319c13d40642.jpg,Floor (Cleaning),0.483,N/A,0,0
+0cfc278d-8451-4eae-8b83-56fb5222d71a.jpg,Electric Panel,0.992,N/A,0,0
+0cfe21f7-2e0d-49ce-a3b1-b8c78138f3f3.jpg,WC Cleanliness,0.464,N/A,0,0
+0d08d980-eb33-4805-8130-ee2d70821b95.jpg,Floor Marble_Tiles,0.501,N/A,0,0
+0d09fe94-d4a4-4edc-80c8-b12628323726.jpg,Drainage (Chamber),0.722,N/A,0,0
+0d0dbbbf-65c0-4172-ae21-10e563cd959e.jpg,Light Fixture,0.956,N/A,0,0
+0d0f18f5-8e26-4efd-985d-8a134b48d6f4.jpg,Door Condition,0.845,N/A,0,0
+0d11cf14-4679-4a0b-a022-ca67d07e87a2.jpg,Floor (Cleaning),0.529,N/A,0,0
+0d132b82-5d02-4774-a4fe-06caa7bcf183.jpg,Lightning_Current,0.944,N/A,0,0
+0d16b9d8-cd06-4460-9e47-d93f178ed5a1.jpg,Wash Basin Condition,0.684,N/A,0,0
+0d1835a2-7427-4716-8db9-f891a940a9cd.jpg,Lightning_Current,0.956,N/A,0,0
+0d1a01b1-06fc-464e-86e3-822e01bc7325.jpg,WC Condition,0.236,N/A,0,0
+0d1e4fc5-e3be-4523-b7ce-c2eb308c03f1.jpg,Floor (Cleaning),0.484,N/A,0,0
+0d1e6105-e2ac-45a5-b5ac-f100ce007c50.jpg,Toilet rolls,0.69,N/A,0,0
+0d21452b-141d-4951-ad35-2a07c118c872.jpg,Flush Tank,0.932,N/A,0,0
+0d2607cb-a581-422e-b5ff-44aebadea985.jpg,WC Cleanliness,0.477,N/A,0,0
+0d400f09-342f-4429-ac17-b29697bc411e.jpg,Wall Tiles,0.448,N/A,0,0
+0d41c82f-c0c6-4ca4-a722-97321df87bbe.jpg,Floor Trap,0.324,N/A,0,0
+0d4b3441-d5ff-4ce4-bdb7-c99ae50f7018.jpg,WC Condition,0.453,N/A,0,0
+0d4ebc35-ee83-4046-8eac-10ca77a83939.jpg,Urinal Condition,0.591,N/A,0,0
+0d50aae1-9790-4cd6-8414-c5b2aac54311.jpg,Floor Marble_Tiles,0.692,N/A,0,0
+0d50b8ae-00ac-4c54-b7cb-dc81d5e7d140.jpg,Toilet rolls,0.567,N/A,0,0
+0d54a18f-3b41-4144-954b-a61f73511ea5.jpg,Door Lock,0.993,N/A,0,0
+0d5a27ed-4575-4cb9-9c41-a69d73af7b63.jpg,Light Fixture,0.787,N/A,0,0
+0d64f16e-b1cb-42cc-ad65-1e6044f922a3.jpg,Wall (Tile Cleaning),0.288,N/A,0,0
+0d691729-3d37-43a4-a8a9-8d615c48263e.jpg,Door Condition,0.667,N/A,0,0
+0d6a1cc3-6d4c-40fd-9473-00839786c370.jpg,Wall (Tile Cleaning),0.459,N/A,0,0
+0d70d975-f4be-464a-a603-d990cf4207ee.jpg,Bolting,0.335,N/A,0,0
+0d7a902b-f4b5-4c98-a92e-7c2c52535ddf.jpg,Wall Tiles,0.35,N/A,0,0
+0d7dff5a-1f08-440f-a18e-d1ed99787369.jpg,WC Condition,0.368,N/A,0,0
+0d870522-1241-441d-9a0b-efc93d0d6384.jpg,WC Cleanliness,0.62,N/A,0,0
+0d876cd8-4f55-473a-96f0-e5e37007081b.jpg,Water Tank Connection,0.957,N/A,0,0
+0d8a483f-88d0-450a-9bda-7815694dab07.jpg,Soap Dispenser,0.435,N/A,0,0
+0f9045da-fe90-4860-8d9a-5411b3fb0cea.jpg,Floor Trap,0.343,N/A,0,0
+0d90c51a-5dd1-4f0b-8c6e-11fad4cc2c89.jpg,Drainage (Chamber),0.442,N/A,0,0
+0d953bd9-6ae5-4955-9a82-8afac5a15f25.jpg,WC Cleanliness,0.594,N/A,0,0
+0d95e4f0-bb97-4333-8f8b-9f7d1d46037f.jpg,Light Fixture,0.683,N/A,0,0
+0da19527-7f58-4bbb-be25-ccf85c3beee8.jpg,Tap Condition,0.365,N/A,0,0
+0da937cd-8a24-4d98-88ee-ba1903e9aa63.jpg,Light Fixture,0.927,N/A,0,0
+0da97dda-9034-48be-ab3c-601ff667e4eb.jpg,Water Tank Connection,0.577,N/A,0,0
+0dabfd86-c243-4599-9cb6-cc7a18337016.jpg,Bolting,1,N/A,0,0
+0daeb592-5c1a-42d7-9245-9394a468c52d.jpg,Jet Spray,0.606,N/A,0,0
+0daf3a13-d12a-44e5-a7e3-42462582ac07.jpg,Drainage (Chamber),0.187,N/A,0,0
+0dafb8d3-4cee-4492-896d-d2f2bade1c0e.jpg,WC Condition,0.578,N/A,0,0
+0db47632-01d9-4352-88ff-aac7a63f525e.jpg,Wall Finish (Plaster_Other),0.965,N/A,0,0
+0db4bbf9-ba07-4c36-8543-6c63bc8a0f78.jpg,Tap Condition,0.863,N/A,0,0
+0db6ab91-6831-4505-b50e-12e11df21fe2.jpg,Drainage (Chamber),0.39,N/A,0,0
+0db78a17-e124-40f9-a604-f66ea379c28c.jpg,Jet Spray,0.699,N/A,0,0
+0f8b9ede-1c84-4d48-89bb-8e1c8f35f1e6.jpg,Water Supply Condition,0.489,N/A,0,0
+0dc421ea-3bc2-49ff-9043-043c944ec7e1.jpg,Floor Marble_Tiles,0.507,N/A,0,0
+0dca7aa9-d56e-437f-9552-14328a950890.jpg,Bolting,0.991,N/A,0,0
+0dd2097a-195b-4dd8-83d9-606a92c66988.jpg,Door Condition,0.649,N/A,0,0
+0dd431c0-caf1-4cdb-aa9b-8ccb28b3b2d3.jpg,Door Condition,0.712,N/A,0,0
+0dd86921-286a-4f8e-b4aa-d4c2ba06892b.jpg,Tap Condition,0.983,N/A,0,0
+0ddcde21-970c-4c1b-8f6d-47c8fccdcfa0.jpg,WC Condition,0.387,N/A,0,0
+0dde38c2-7533-4dd3-bbfd-4f73e7ad23af.jpg,Mirror,0.492,N/A,0,0
+0de0796e-4fb0-4bce-8c8a-daf0a5b888d9.jpg,Flush Tank,0.239,N/A,0,0
+0de2d35e-7662-42c9-a34f-d3137facbbb2.jpg,Mirror,0.395,N/A,0,0
+0de4acd8-e594-44dd-b8eb-876a52301d9a.jpg,Hand Dryer,0.438,N/A,0,0
+0de4b6e8-e5cc-43e5-8f31-3fcd208fe9c0.jpg,Door Condition,0.814,N/A,0,0
+0dea69f4-16c2-4226-b5ed-3b8db7805102.jpg,Flush Tank,0.516,N/A,0,0
+0deae358-9f41-4fc9-9c32-065749f69dd3.jpg,Drainage (Chamber),0.763,N/A,0,0
+0ded16cb-cbd1-4131-b18a-6e1855617d10.jpg,Toilet rolls,0.558,N/A,0,0
+0df0be5b-01e1-460b-8596-a17ab6eb8d3c.jpg,Door Lock,0.585,N/A,0,0
+0df2c312-8a88-44cd-a094-32895913a48e.jpg,Drainage (Chamber),0.621,N/A,0,0
+0fb4eecc-5eb1-4a35-ac3e-10cd27402a54.jpg,Drainage (Chamber),0.155,N/A,0,0
+0dfe278e-3d60-486a-adab-d2ad6efcc207.jpg,Bolting,0.984,N/A,0,0
+0e0d9186-883c-458a-9741-f009b215a49a.jpg,Toilet rolls,0.809,N/A,0,0
+0e0e7121-12c9-4c5c-aa36-527d62792cb4.jpg,Wall (Tile Cleaning),0.676,N/A,0,0
+0e103bbc-2eeb-4b18-96d8-b58b97000a75.jpg,Toilet rolls,0.287,N/A,0,0
+0e1110a4-fda7-402c-973b-c52dd20a447b.jpg,Floor Marble_Tiles,0.469,N/A,0,0
+0e118a51-3c31-4e67-b92b-52ab4aa27dbc.jpg,Wall (Tile Cleaning),0.253,N/A,0,0
+0e1654d5-c8cb-4362-a389-e236e658a3f8.jpg,Flush Tank,0.715,N/A,0,0
+0e19d309-47b1-4bf5-9447-31d4633fb792.jpg,Jet Spray,0.821,N/A,0,0
+0e24fa80-4f44-463a-9dc0-70a396ad1b00.jpg,WC Condition,0.929,N/A,0,0
+0e2b95ed-6d1b-4fb7-8f60-fb87d3992c1b.jpg,Door Lock,0.998,N/A,0,0
+0e2ce2e1-f79a-4677-882e-32c6dabaa6a9.jpg,Floor Trap,0.412,N/A,0,0
+0e2e0e3a-5414-473a-baaf-791067e5bf13.jpg,Wall Tiles,0.815,N/A,0,0
+0e2fc78e-5746-4085-848d-ee43614446d6.jpg,Wall Finish (Plaster_Other),0.509,N/A,0,0
+0e305bed-388d-498b-a20d-62169ecac308.jpg,Hand Dryer,0.395,N/A,0,0
+0e314856-5adf-4f8b-a2d9-b52448a91dd9.jpg,Wash Basin Condition,0.546,N/A,0,0
+0e31e892-0a26-43d3-a1de-ad589dcf281d.jpg,Light Fixture,0.985,N/A,0,0
+0e370bc7-e0de-4d04-81dd-fa67c52b01bb.jpg,Floor Trap,0.374,N/A,0,0
+0e3ebd58-0d35-4dfc-a89c-ea4fe27f2ea0.jpg,Jet Spray,0.896,N/A,0,0
+0e4aab2b-58bc-492e-948c-11f7499dffd2.jpg,Door Condition,0.835,N/A,0,0
+0e4be3e9-60d3-43f1-9f4e-d2b8318fb879.jpg,Floor (Cleaning),0.84,N/A,0,0
+0e53d99c-ad8a-4b81-b5a7-4b6599e83693.jpg,Door Lock,0.189,N/A,0,0
+0e565239-08ab-4dc6-89d0-26df2018cf99.jpg,Bin,0.27,N/A,0,0
+0e5bf814-426b-476a-a723-f829bc27200a.jpg,Soap Dispenser,0.223,N/A,0,0
+0e5cac9d-f8fa-4ee3-a972-c8a054b61b8b.jpg,Tap Condition,0.644,N/A,0,0
+0e5d0722-65b6-4a4b-8950-6247c6ba7bce.jpg,Floor Trap,0.357,N/A,0,0
+0e5dded4-af13-4df7-b938-7ca5cb82407a.jpg,Light Fixture,0.638,N/A,0,0
+0e5f10b2-14e2-4433-ad61-5f7d92bd3292.jpg,Floor Trap,0.492,N/A,0,0
+0e641e4b-b7e6-48f3-bfa6-aa50218453ad.jpg,Mirror,0.647,N/A,0,0
+0e6f34c4-fe78-4485-b905-655c1b70cf58.jpg,Floor Marble_Tiles,0.272,N/A,0,0
+0e72838c-6473-48ba-bb72-4a3ec5ada710.jpg,Wash Basin Condition,0.841,N/A,0,0
+0e7617ce-e646-42b4-bb60-b4248b51c4a1.jpg,WC Condition,0.492,N/A,0,0
+0e7a8617-d447-455b-9789-3d0a4f8221b6.jpg,Flush Tank,0.931,N/A,0,0
+0e84fc04-e77b-48c4-81ad-d91c7929839e.jpg,Door Condition,0.3,N/A,0,0
+0e883638-2212-44eb-93b6-d982a35aa4ad.jpg,WC Condition,0.582,N/A,0,0
+0e89631d-69ed-4ecc-b605-b08d0d75b189.jpg,Floor Marble_Tiles,0.623,N/A,0,0
+0e8a6561-46d8-482a-95e5-ce7e303c4958.jpg,Wall Finish (Plaster_Other),0.363,N/A,0,0
+0e8abcc5-7ba0-4b67-af39-b7477f41fc0c.jpg,WC Condition,0.484,N/A,0,0
+0e93f568-9695-4ce0-8d70-269e9cf3fda2.jpg,Drainage (Pipe),0.919,N/A,0,0
+0e95de86-8863-4612-81e2-cc6f626d239d.jpg,Light Fixture,0.503,N/A,0,0
+0e9aae51-572e-42ca-b931-c63a9ab196f7.jpg,Light Fixture,0.948,N/A,0,0
+0e9af89b-a9c0-4892-99ab-d648a4368da4.jpg,Bolting,0.874,N/A,0,0
+0ea2938b-a025-4462-ae61-115df1ba1916.jpg,Floor Marble_Tiles,0.505,N/A,0,0
+0eac475d-3c1c-48af-ad68-48800a4c5ee6.jpg,Door Lock,0.526,N/A,0,0
+0eb89429-ee25-482a-8964-3a361be6f540.jpg,Drainage (Slope),0.587,N/A,0,0
+0ebc87f7-6602-4942-b13d-0f63661bc4cb.jpg,Light Fixture,0.97,N/A,0,0
+0ec3c876-d8dd-4735-ae88-ec57a4c698d8.jpg,WC Condition,0.437,N/A,0,0
+0eca21ec-0053-4edf-889d-7ef9ff6299b4.jpg,Urinal Condition,0.864,N/A,0,0
+0ed88262-1f56-4b82-8cf9-f6c76d38429c.jpg,Toilet rolls,0.496,N/A,0,0
+0edc84b8-b3b6-4125-835a-e638556fb1ca.jpg,Floor Marble_Tiles,0.575,N/A,0,0
+0edca0d3-6901-4b3a-a0e7-14c5c1a247d8.jpg,Toilet rolls,0.348,N/A,0,0
+0edce69b-318a-4b72-aa58-dd15119577ad.jpg,Lightning_Current,0.573,N/A,0,0
+0ee23563-5d74-40aa-a989-d4e142335011.jpg,Tap Condition,0.803,N/A,0,0
+0ee3f576-706c-47ed-b6a9-70e34e758097.jpg,Wall Finish (Plaster_Other),0.914,N/A,0,0
+0ee9974a-e77d-4faf-a29c-725d238882bd.jpg,Wall Finish (Plaster_Other),0.824,N/A,0,0
+0eeddf3e-2312-4870-bc5e-15e04dbc3460.jpg,Floor (Cleaning),0.444,N/A,0,0
+0eee087c-d9fa-46fc-bd2f-cd49b9a25e84.jpg,Floor (Cleaning),0.288,N/A,0,0
+0eefa405-96d1-4341-8d3f-8966964099cc.jpg,Drainage (Chamber),0.28,N/A,0,0
+0ef35ca3-74b2-4d0c-ada3-b74685d0de89.jpg,Door Lock,0.947,N/A,0,0
+0ef7c8b5-c8e4-4991-a0a6-a7bb2b90bec0.jpg,Floor (Cleaning),0.591,N/A,0,0
+0eff837e-e42b-4da0-b7f2-1fb18b900bdb.jpg,WC Condition,0.34,N/A,0,0
+0f016623-493c-4f7d-91a8-ab5957476dc0.jpg,Floor Trap,0.44,N/A,0,0
+0f01d7b4-6ea3-4d87-a869-3505a3bb074b.jpg,Hand Dryer,0.465,N/A,0,0
+0f0dcac1-3422-4e4b-9533-0c2513e71bfb.jpg,Floor (Cleaning),0.469,N/A,0,0
+0f10f929-acad-460e-a59a-57272a24d671.jpg,Door Lock,0.804,N/A,0,0
+0f15a88c-b9fa-4f11-a2b3-c5b1a22144b2.jpg,Wash Basin Condition,0.658,N/A,0,0
+0f16e5da-e16b-4a24-9d2a-17b3ef4c9208.jpg,Flush Tank,0.36,N/A,0,0
+0f20acaf-b8c4-435d-83e2-880a06f6c246.jpg,Wash Basin Condition,0.751,N/A,0,0
+0f2308fa-a299-4ea9-bf2a-cfa69c9a79dd.jpg,Tap Condition,0.991,N/A,0,0
+0f27f9da-6a01-43c0-838d-1e4c8f8bcd04.jpg,Mirror,0.978,N/A,0,0
+0f299467-71e9-47d7-94ca-3cc25ba49405.jpg,Door Condition,0.294,N/A,0,0
+0f2c843c-e738-4b64-a32f-265ef21889ce.jpg,Door Condition,0.289,N/A,0,0
+0f30f841-7b54-4ee1-acc1-e8135fb8b6c3.jpg,Lightning_Current,0.825,N/A,0,0
+0f31956d-3b14-4827-95d4-1b1afcd9ca64.jpg,Door Condition,0.847,N/A,0,0
+0f339cbf-ba43-40ac-9b44-d5f2d203ef59.jpg,Floor Marble_Tiles,0.802,N/A,0,0
+0f3b72fc-2486-435e-a1bc-296fbc0fb1a0.jpg,Floor (Cleaning),0.413,N/A,0,0
+0f3d806f-9544-4aa4-a082-04bdd1fd9879.jpg,Wall Tiles,0.602,N/A,0,0
+0f3eca79-b423-4e09-adf4-fef27479c685.jpg,Drainage (Slope),0.551,N/A,0,0
+0f3fb316-2e6e-416e-8ece-b960351a4fe3.jpg,Tap Condition,0.82,N/A,0,0
+0f40bb31-3881-429a-8bb7-106e995d01ce.jpg,Wall Finish (Plaster_Other),0.735,N/A,0,0
+0f432f98-d100-40e3-aece-c2125f044b52.jpg,Light Fixture,0.974,N/A,0,0
+0f4d39f3-b6c1-4d34-b8f7-b5a3784050d9.jpg,Lightning_Current,0.972,N/A,0,0
+0f56c96f-57c3-4a05-8ff5-99504e48c811.jpg,WC Cleanliness,0.482,N/A,0,0
+0f904e8e-20f7-4209-a616-9058dd7eda80.jpg,Toilet rolls,0.501,N/A,0,0
+0f5968e1-f4fb-47ac-b0b3-99340bd6ef56.jpg,Wall Tiles,0.431,N/A,0,0
+0f97e420-ab63-4bdf-a317-449efc38080d.jpg,Door (Cleaning),0.403,N/A,0,0
+0f99e6fe-52c0-45ba-a11c-6edbc4a3a2ff.jpg,WC Condition,0.424,N/A,0,0
+0f9aaaa9-74ea-4b92-9e24-98733fb452c8.jpg,Bolting,0.999,N/A,0,0
+0fa02922-240d-4805-b4eb-3b6207084d51.jpg,Hand Dryer,0.515,N/A,0,0
+0fa0dc43-1dfd-493b-b1a6-2ad0db3c5739.jpg,Electric Panel,0.527,N/A,0,0
+0fa5e324-0df6-4b0b-a0b4-ec46b46c4b47.jpg,Lightning_Current,0.415,N/A,0,0
+0fa6f7c8-84db-404d-8848-e445018f70b9.jpg,Wall Tiles,0.811,N/A,0,0
+0faa2f9e-81d6-4dd6-8475-3128a2b0a0de.jpg,Septic Tank _ Sever Line,0.962,N/A,0,0
+0f6028f5-13fc-42eb-8dc7-20ff40293585.jpg,Wall Tiles,0.956,N/A,0,0
+0fac8a4b-5375-4f2f-a130-12bc6d791142.jpg,Floor Marble_Tiles,0.391,N/A,0,0
+0fae33bc-9d53-4b18-8177-4a701cbdc2f2.jpg,Soap Dispenser,0.644,N/A,0,0
+0fb1fcd0-ceb8-452b-a52c-b8733dbbacdc.jpg,Door Lock,0.98,N/A,0,0
+0f61678d-960e-42f6-803e-6322afe09264.jpg,Water Supply Condition,0.99,N/A,0,0
+0ad05575-dc96-4104-802e-8942561f9fed.jpg,Lightning_Current,0.223,N/A,0,0
+0f6305a6-0434-4fa8-ab37-bcfadf6719fe.jpg,Lightning_Current,0.992,N/A,0,0
+0f68d606-3107-4ff0-808a-a8dffbf1afce.jpg,Wall Finish (Plaster_Other),0.873,N/A,0,0
+0f6d4630-b4c3-44c3-840e-d2ec953482a3.jpg,Bolting,0.995,N/A,0,0
+0f726978-f586-405d-be4b-986a6a19a4e1.jpg,Floor Marble_Tiles,0.835,N/A,0,0
+0afbd11a-8c54-44d6-93ff-2b43642136c3.jpg,Light Fixture,0.716,N/A,0,0
+0afd0456-53c0-4c00-b1f4-446df7556f76.jpg,Tap Condition,0.729,N/A,0,0
+0affd476-1516-462e-9a9d-11aa34519ea8.jpg,Jet Spray,0.355,N/A,0,0
+0f7ac042-3703-47f8-822e-08dce31f7b29.jpg,Lightning_Current,0.971,N/A,0,0
+0f7df9a7-7579-4952-8214-8f544bd05d3b.jpg,WC Condition,0.524,N/A,0,0
+0b06eab6-8d9d-4164-9a61-e4070b2986b9.jpg,Floor (Cleaning),0.443,N/A,0,0
+0f812fa9-1f68-497e-8cd8-87b235b09fbf.jpg,Door Condition,0.514,N/A,0,0
+0f877fea-3ee9-4672-a02c-ee4989169bf9.jpg,Flush Tank,0.423,N/A,0,0
+0b0c16ac-2458-4612-b9b8-4b9cef8b421b.jpg,Floor (Cleaning),0.331,N/A,0,0
+0f87e42f-b9db-4621-b2d5-7fdebfa68e2c.jpg,Door Condition,0.136,N/A,0,0
+0f4fd423-c11e-4459-9707-a15e3beab2da.jpg,Light Fixture,0.683,N/A,0,0

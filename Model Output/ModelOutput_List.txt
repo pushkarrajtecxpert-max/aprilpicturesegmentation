@@ -1,0 +1,48 @@
+ Volume in drive D has no label.
+ Volume Serial Number is 68BF-E6C7
+
+ Directory of D:\Model Output
+
+03-09-2026  02:49    <DIR>          .
+03-09-2026  02:49    <DIR>          ..
+10-06-2026  02:03           156,540 all_parameter_predictions_8_june.csv
+29-06-2026  01:19           201,483 all_parameter_ranking_29_june.csv
+26-08-2026  01:00           893,127 all_resnet_predictions.csv
+06-08-2026  05:41               136 detection_ranking_29_june.csv
+10-03-2026  20:37        40,667,866 final_output10_3.csv
+03-03-2026  05:49           624,953 final_output2 accuracy.csv
+03-03-2026  05:49           624,953 final_output2.csv
+05-03-2026  21:49            19,823 final_output5_3.csv
+10-03-2026  00:52             1,183 final_output9_3.csv
+10-03-2026  20:46        41,095,461 final_output_parameter_rating10_3_1.csv
+19-03-2026  06:41        25,783,803 final_output_parameter_rating10_3_1_excel.xlsx
+05-03-2026  08:22             1,954 final_parameter_outputv_5_3.csv
+21-04-2026  05:16            30,150 final_ranking_fixed_21_4.csv
+02-09-2026  06:27        24,034,165 final_ranking_output10_3_excel.xlsx
+01-04-2026  06:11            23,386 final_ranking_output1_4.csv
+02-04-2026  04:20                97 final_ranking_output2_4.csv
+11-03-2026  01:59         4,028,722 final_ranking_output9_3.csv
+03-03-2026  05:26            17,094 final_ranking_outputv2.csv
+12-05-2026  06:28        12,768,251 merged_category_parameter_status4_5_1.csv
+23-04-2026  04:05        13,042,979 Model Output 23_3_1.csv
+02-09-2026  06:24        12,768,122 Model Output 4_5_1.csv
+03-09-2026  01:31             6,185 Model Output.xlsx
+02-09-2026  03:24        12,768,122 Model Output3_3.csv
+03-09-2026  02:49                 0 ModelOutput_List.txt
+02-09-2026  03:38             1,404 model_comparison.csv
+20-05-2026  04:31        36,621,781 output_category_parameter_status18_5_1.csv
+20-05-2026  04:34           100,902 output_category_parameter_status18_5_1_excel.xlsx
+02-06-2026  05:00        36,489,578 output_category_parameter_status1_6_2.csv
+02-06-2026  05:00           101,406 output_category_parameter_status1_6_2_excel.xlsx
+02-06-2026  04:59        36,489,690 output_category_parameter_status28_5_2.csv
+28-05-2026  06:31           100,952 output_category_parameter_status28_5_2_excel.xlsx
+12-05-2026  06:28        12,768,251 output_category_parameter_status4_5_1.csv
+02-09-2026  05:43        12,740,800 output_segmentation_model_2_sep.csv
+03-09-2026  01:29         5,096,084 prediction_detection_ranking_29_june.csv
+02-09-2026  07:44           166,542 prediction_results_2_sep.csv
+31-07-2026  01:49        13,309,922 prediction_segmentation_ranking_28_july.csv
+18-08-2026  08:16        13,309,922 prediction_segmentation_ranking_28_julyv2.csv
+28-07-2026  02:12                97 segmentation_ranking_28_july.csv
+06-08-2026  05:51               136 segmentation_ranking_6_august.csv
+              39 File(s)    356,856,022 bytes
+               2 Dir(s)  11,719,131,136 bytes free

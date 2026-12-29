@@ -1,0 +1,49 @@
+model_name,best_accuracy_top1
+all_categories_new,0.80921
+Bin_model,0.61765
+Bolting_model,0.68333
+Cleaning Materials_model,1
+Current Earthing_model,0.91667
+Door & Door Lock_model,0.86772
+Door (Cleaning)_model,0.80838
+Drainage (Chamber)_model,0.71429
+Drainage (Pipe)_model,0.82857
+Drainage (Slope)_model,0.88571
+Drainage_model,0.99095
+Electric Panel_model,0.68627
+Electrical_model,0.96934
+Equipment_model,1
+Fan_model,0.33333
+Floor (Cleaning)_model,0.65667
+Floor Marble_Tiles_model,0.78505
+Floor Trap_model,0.8
+Flush Tank_model,0.88764
+Garbage Heap_model,0.90123
+Infrastructure_model,0.99921
+Jet Spray_model,0.91667
+Light Fixture_model,0.9819
+Manhole Cover & Chamber_model,0.875
+Mirror Cleanliness_model,1
+Mirror_model,0.57143
+plumbing_model,0.99503
+Power supply_model,0.5
+Pump & Moter_model,0.94175
+Rain Water Pipe_model,0.66667
+Roaster Dashboard_model,0.96774
+Signage Visibility_model,0.9596
+Soap Dispenser_model,0.88136
+Soap_model,0.83333
+structural_model,0.99689
+Switches and Board_model,0.85714
+Tap_model,0.84848
+Toilet Cleaner (Harpic)_model,0.66667
+Urinal Cleanliness_model,0.7
+Urinal Condition_model,0.66667
+Wall (Tile Cleaning)_model,0.69461
+Wall Finish (Plaster_Other)_model,0.78231
+Wall Tiles_model,0.73282
+Wash Basin_model,0.44681
+Water Supply_model,0.5102
+Water Tank Connection_model,0.96
+WC Cleanliness_model,0.71631
+WC Condition_model,0.90751
